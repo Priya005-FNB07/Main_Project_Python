@@ -1,0 +1,2001 @@
+EmployeeID,Name,Department,Gender,JobRole,Education,Age,Salary,Bonus,Attrition,TotalCompensation
+1001,Emp_1,Sales,Male,Manager,High School,39,39239,6909,No,46148
+1002,Emp_2,Marketing,Male,Consultant,Masters,53,30416,17150,No,47566
+1003,Emp_3,IT,Female,Executive,High School,24,23412,28602,No,52014
+1004,Emp_4,Marketing,Female,Engineer,Masters,23,101976,5080,No,107056
+1005,Emp_5,Marketing,Male,Executive,PhD,54,44406,7083,No,51489
+1006,Emp_6,Finance,Female,Consultant,PhD,40,21875,18378,No,40253
+1007,Emp_7,IT,Male,Manager,Masters,38,57066,20217,No,77283
+1008,Emp_8,IT,Male,Analyst,Bachelors,54,25752,23074,No,48826
+1009,Emp_9,IT,Male,Consultant,High School,33,106753,22140,No,128893
+1010,Emp_10,Marketing,Male,Manager,PhD,24,98025,7670,Yes,105695
+1011,Emp_11,Sales,Female,Engineer,Bachelors,47,21353,8751,No,30104
+1012,Emp_12,IT,Male,Executive,High School,56,46986,16744,No,63730
+1013,Emp_13,Operations,Female,Executive,PhD,29,106907,10261,No,117168
+1014,Emp_14,Marketing,Female,Executive,PhD,57,34691,19691,No,54382
+1015,Emp_15,Finance,Female,Engineer,Masters,28,89847,11852,No,101699
+1016,Emp_16,Sales,Female,Manager,High School,57,68075,6494,No,74569
+1017,Emp_17,Operations,Male,Engineer,Bachelors,37,30794,27124,No,57918
+1018,Emp_18,Operations,Female,Executive,Bachelors,45,88470,29439,No,117909
+1019,Emp_19,Finance,Male,Consultant,Bachelors,22,36406,22285,No,58691
+1020,Emp_20,Sales,Female,Analyst,High School,46,95930,5672,Yes,101602
+1021,Emp_21,Marketing,Female,Engineer,Bachelors,31,46872,13630,,60502
+1022,Emp_22,HR,Male,Engineer,Bachelors,37,61708,15268,,76976
+1023,Emp_23,Sales,Male,Manager,Bachelors,37,40800,5444,No,46244
+1024,Emp_24,Finance,Male,Manager,Masters,29,63397,14157,No,77554
+1025,Emp_25,Operations,Female,Engineer,Masters,50,57909,16982,No,74891
+1026,Emp_26,Marketing,Female,Executive,High School,49,41352,13655,No,55007
+1027,Emp_27,Sales,Male,Analyst,High School,27,113848,23582,No,137430
+1028,Emp_28,HR,Male,Manager,Bachelors,37,35438,7287,No,42725
+1029,Emp_29,HR,Male,Executive,Masters,41,108921,16957,No,125878
+1030,Emp_30,IT,Male,Consultant,PhD,37,64999,9008,No,74007
+1031,Emp_31,IT,Female,Manager,PhD,28,38482,16696,No,55178
+1032,Emp_32,Finance,Male,Executive,Bachelors,35,52471,14104,No,66575
+1033,Emp_33,Sales,Male,Executive,Bachelors,47,67279,5496,No,72775
+1034,Emp_34,Sales,Male,Analyst,Masters,47,74213,6463,No,80676
+1035,Emp_35,Operations,Male,Analyst,Masters,35,33026,28212,No,61238
+1036,Emp_36,Operations,Female,Consultant,Masters,28,105184,25637,No,130821
+1037,Emp_37,Operations,Male,Executive,High School,54,25435,17459,No,42894
+1038,Emp_38,IT,Female,Executive,High School,47,28493,21877,No,50370
+1039,Emp_39,Sales,Male,Analyst,Bachelors,41,92227,26449,No,118676
+1040,Emp_40,Sales,Male,Manager,High School,24,79321,26814,No,106135
+1041,Emp_41,HR,Female,Manager,Masters,25,22763,22810,No,45573
+1042,Emp_42,IT,Male,Engineer,Masters,47,40389,14884,No,55273
+1043,Emp_43,Marketing,Female,Analyst,High School,32,51498,23177,Yes,74675
+1044,Emp_44,,Female,Engineer,PhD,23,83755,7723,No,91478
+1045,Emp_45,Marketing,Male,Analyst,Bachelors,35,55825,22042,Yes,77867
+1046,Emp_46,HR,Female,Consultant,PhD,51,36934,9761,Yes,46695
+1047,Emp_47,Finance,Female,Executive,Bachelors,33,25574,12630,No,38204
+1048,Emp_48,Sales,Female,Consultant,PhD,47,58179,21375,No,79554
+1049,Emp_49,HR,Female,Analyst,High School,54,21587,13741,,35328
+1050,Emp_50,Sales,Female,Executive,Bachelors,34,62782,9350,Yes,72132
+1051,Emp_51,Operations,Female,Manager,Bachelors,35,74412,5207,Yes,79619
+1052,Emp_52,Finance,Female,Manager,Bachelors,45,80561,9190,No,89751
+1053,Emp_53,Finance,Female,Engineer,Masters,55,97224,6883,,104107
+1054,Emp_54,HR,Male,Analyst,Masters,47,24409,7886,No,32295
+1055,Emp_55,Finance,,Analyst,PhD,42,91319,21861,No,113180
+1056,Emp_56,Marketing,Female,Manager,High School,49,119016,13953,No,132969
+1057,Emp_57,Finance,Male,Consultant,Masters,57,46751,13381,No,60132
+1058,Emp_58,Sales,MALE,Executive,Bachelors,23,58174,28238,No,86412
+1059,Emp_59,Sales,Female,Consultant,Masters,30,76572,18795,No,95367
+1060,Emp_60,Sales,Male,Consultant,High School,44,81416,22139,No,103555
+1061,Emp_61,Sales,Female,Manager,Masters,36,32041,14638,No,46679
+1062,Emp_62,Marketing,Female,Manager,Bachelors,34,43227,9931,No,53158
+1063,Emp_63,IT,Female,Manager,PhD,44,55201,14855,No,70056
+1064,Emp_64,Operations,Female,Engineer,Bachelors,38,56069,10724,No,66793
+1065,Emp_65,HR,Male,Consultant,High School,23,102190,17420,No,119610
+1066,Emp_66,Sales,Female,Analyst,PhD,41,46370,25534,No,71904
+1067,Emp_67,Finance,Female,Executive,Masters,41,115018,9060,No,124078
+1068,Emp_68,Sales,Female,Engineer,Masters,24,31586,9765,No,41351
+1069,Emp_69,Finance,Male,Analyst,Masters,33,70231,24996,No,95227
+1070,Emp_70,Operations,Female,Consultant,PhD,23,25322,11553,No,36875
+1071,Emp_71,Operations,Male,Manager,Bachelors,57,85294,12378,Yes,97672
+1072,Emp_72,Operations,Male,Consultant,PhD,35,99468,23073,No,122541
+1073,Emp_73,Finance,Female,Executive,PhD,37,49299,22700,,71999
+1074,Emp_74,Sales,Female,Engineer,High School,40,110715,12130,Yes,122845
+1075,Emp_75,Operations,Male,Engineer,PhD,55,90793,8186,No,98979
+1076,Emp_76,Marketing,Female,Executive,Masters,27,66501,10789,No,77290
+1077,Emp_77,Finance,Male,Analyst,Bachelors,34,77134,21122,No,98256
+1078,Emp_78,Finance,Male,Analyst,Bachelors,57,29777,22529,No,52306
+1079,Emp_79,Sales,Female,Engineer,Bachelors,43,31249,25778,No,57027
+1080,Emp_80,Finance,Female,Engineer,Masters,39,41390,12942,Yes,54332
+1081,Emp_81,Finance,Male,Manager,Masters,33,40369,12548,No,52917
+1082,Emp_82,Operations,Male,Analyst,Masters,51,32881,21944,No,54825
+1083,Emp_83,Sales,Male,Executive,Masters,28,29587,23296,Yes,52883
+1084,Emp_84,Operations,Male,Analyst,Masters,53,113800,23248,No,137048
+1085,Emp_85,Operations,Female,Manager,PhD,40,94327,5296,No,99623
+1086,Emp_86,Sales,Female,Engineer,Masters,27,107911,7409,No,115320
+1087,Emp_87,HR,Female,Engineer,Masters,41,108147,29014,No,137161
+1088,Emp_88,Operations,Female,Manager,Masters,48,27833,6461,No,34294
+1089,Emp_89,Marketing,Female,Executive,Masters,58,67013,25676,No,92689
+1090,Emp_90,Marketing,Male,Engineer,Bachelors,28,83620,7268,No,90888
+1091,Emp_91,Finance,Female,Consultant,Masters,26,35754,22378,No,58132
+1092,Emp_92,Marketing,Female,Engineer,PhD,32,98113,11554,No,109667
+1093,Emp_93,Finance,Female,Consultant,PhD,36,116631,21391,No,138022
+1094,Emp_94,HR,Female,Manager,PhD,24,106784,23899,No,130683
+1095,Emp_95,Sales,Female,Manager,High School,26,55282,22801,No,78083
+1096,Emp_96,Sales,Male,Engineer,Bachelors,44,56737,23700,No,80437
+1097,Emp_97,Sales,Male,Analyst,Masters,58,117427,12358,No,129785
+1098,Emp_98,Marketing,Male,Consultant,High School,30,44124,25316,No,69440
+1099,Emp_99,HR,Female,Executive,Masters,36,90102,27588,No,117690
+1100,Emp_100,Marketing,Male,Engineer,High School,24,22196,22671,No,44867
+1101,Emp_101,Marketing,Male,Executive,High School,50,81527,22502,No,104029
+1102,Emp_102,HR,Female,Engineer,PhD,27,116651,12637,No,129288
+1103,Emp_103,HR,Female,Analyst,PhD,38,105395,5660,No,111055
+1104,Emp_104,HR,Female,Analyst,High School,47,31345,13907,Yes,45252
+1105,Emp_105,HR,Male,Analyst,PhD,42,,11922,No,
+1106,Emp_106,Sales,Male,Analyst,High School,29,86400,16953,Yes,103353
+1107,Emp_107,IT,Female,Manager,Bachelors,42,32055,29488,Yes,61543
+1108,Emp_108,IT,Female,Manager,PhD,32,105283,27721,No,133004
+1109,Emp_109,HR,Male,Consultant,PhD,59,64484,23913,No,88397
+1110,Emp_110,IT,Male,Executive,PhD,29,97514,8970,Yes,106484
+1111,Emp_111,IT,Female,Engineer,Bachelors,45,110135,8407,Yes,118542
+1112,Emp_112,HR,Female,Engineer,High School,56,55771,14046,No,69817
+1113,Emp_113,IT,Male,Manager,Masters,35,77654,28800,No,106454
+1114,Emp_114,Marketing,Female,Engineer,PhD,35,66540,19547,No,86087
+1115,Emp_115,Finance,Male,Manager,High School,31,103151,9760,No,112911
+1116,Emp_116,Finance,Male,Consultant,Bachelors,33,49377,23281,No,72658
+1117,Emp_117,HR,Male,Executive,Masters,59,115567,27748,No,143315
+1118,Emp_118,Sales,Male,Consultant,PhD,55,69573,29848,No,99421
+1119,Emp_119,HR,Female,Analyst,Bachelors,31,62733,18465,Yes,81198
+1120,Emp_120,Sales,Female,Analyst,Bachelors,38,31760,9087,No,40847
+1121,Emp_121,Finance,Male,Analyst,Masters,38,119250,25758,No,145008
+1122,Emp_122,HR,Male,Consultant,High School,24,45762,12607,No,58369
+1123,Emp_123,Operations,Male,Engineer,PhD,52,70986,9019,No,80005
+1124,Emp_124,Marketing,Male,Executive,PhD,22,54332,5815,No,60147
+1125,Emp_125,IT,Male,Analyst,High School,33,60100,17563,Yes,77663
+1126,Emp_126,Sales,Female,Analyst,High School,25,24944,18292,Yes,43236
+1127,Emp_127,Operations,Female,Analyst,High School,34,68825,28639,Yes,97464
+1128,Emp_128,IT,Female,Executive,Masters,55,33877,21158,No,55035
+1129,Emp_129,IT,Female,Analyst,Masters,42,49990,5922,No,55912
+1130,Emp_130,HR,Male,Executive,PhD,43,119612,17929,No,137541
+1131,Emp_131,IT,Male,Analyst,Masters,25,75283,19925,Yes,95208
+1132,Emp_132,Marketing,Male,Consultant,Bachelors,39,23258,26251,No,49509
+1133,Emp_133,Operations,Male,Consultant,PhD,26,51629,22648,No,74277
+1134,Emp_134,IT,Male,Executive,Masters,40,57579,25108,No,82687
+1135,Emp_135,HR,Female,Consultant,High School,23,42958,15979,,58937
+1136,Emp_136,Marketing,Male,Executive,Bachelors,33,59465,7722,Yes,67187
+1137,Emp_137,Finance,Female,Consultant,High School,38,105853,10355,No,116208
+1138,Emp_138,Operations,Female,Consultant,PhD,31,35775,18301,No,54076
+1139,Emp_139,IT,Female,Executive,High School,55,96575,7550,Yes,104125
+1140,Emp_140,HR,Female,Engineer,Masters,27,114633,26703,,141336
+1141,Emp_141,Finance,Male,Consultant,Masters,29,54207,16141,No,70348
+1142,Emp_142,Finance,Female,Analyst,PhD,32,42553,28070,No,70623
+1143,Emp_143,Sales,Female,Engineer,High School,33,73632,23057,No,96689
+1144,Emp_144,Marketing,Female,Executive,PhD,30,20055,25971,Yes,46026
+1145,Emp_145,IT,Male,Engineer,High School,23,108697,16284,No,124981
+1146,Emp_146,HR,Male,Manager,Bachelors,29,52873,26737,No,79610
+1147,Emp_147,Sales,Male,Manager,Masters,32,100720,28241,Yes,128961
+1148,Emp_148,Marketing,Female,Consultant,PhD,57,86205,23050,No,109255
+1149,Emp_149,Sales,Female,Consultant,Bachelors,31,98199,25895,Yes,124094
+1150,Emp_150,Operations,Male,Analyst,Bachelors,42,45318,27556,No,72874
+1151,Emp_151,Marketing,Female,Engineer,PhD,41,53734,6384,Yes,60118
+1152,Emp_152,Marketing,Male,Manager,PhD,29,102227,25787,Yes,128014
+1153,Emp_153,IT,Male,Consultant,Bachelors,57,38522,25338,No,63860
+1154,Emp_154,Marketing,Female,Engineer,High School,50,31656,27689,Yes,59345
+1155,Emp_155,Sales,Female,Consultant,Bachelors,33,35893,13252,No,49145
+1156,Emp_156,Marketing,Female,Consultant,PhD,35,36493,12238,Yes,48731
+1157,Emp_157,IT,Female,Manager,Bachelors,42,23632,28365,No,51997
+1158,Emp_158,IT,Male,Manager,High School,43,115872,11026,Yes,126898
+1159,Emp_159,Operations,Male,Consultant,Masters,42,108648,27993,Yes,136641
+1160,Emp_160,Sales,Male,Executive,Masters,51,81779,15482,No,97261
+1161,Emp_161,Finance,Male,Consultant,Bachelors,41,58452,18801,No,77253
+1162,Emp_162,Finance,Male,Consultant,High School,45,33266,21120,No,54386
+1163,Emp_163,Marketing,Female,Analyst,Masters,44,81607,20580,No,102187
+1164,Emp_164,Operations,Male,Analyst,Bachelors,28,36940,13664,Yes,50604
+1165,Emp_165,HR,Male,Analyst,Bachelors,30,44003,22342,No,66345
+1166,Emp_166,Marketing,Male,Executive,High School,22,118408,5493,Yes,123901
+1167,Emp_167,Operations,Female,Executive,PhD,47,54815,28426,No,83241
+1168,Emp_168,Sales,Female,Consultant,Bachelors,59,50869,21465,No,72334
+1169,Emp_169,Sales,Female,Analyst,PhD,59,69297,11999,No,81296
+1170,Emp_170,Sales,Female,Executive,PhD,43,80107,18833,No,98940
+1171,Emp_171,Sales,Male,Manager,Masters,31,102793,7970,Yes,110763
+1172,Emp_172,Sales,Male,Consultant,PhD,27,36682,5011,No,41693
+1173,Emp_173,Operations,Female,Engineer,High School,38,39622,29208,No,68830
+1174,Emp_174,Operations,Female,Consultant,Masters,59,50408,20551,No,70959
+1175,Emp_175,IT,Male,Engineer,Masters,45,28837,22145,Yes,50982
+1176,Emp_176,Finance,Male,Analyst,Masters,31,84210,8185,No,92395
+1177,Emp_177,Sales,Female,Engineer,Bachelors,29,35407,21409,No,56816
+1178,Emp_178,HR,Female,Analyst,Bachelors,42,49309,6806,No,56115
+1179,Emp_179,Operations,Female,Manager,PhD,27,91918,28035,No,119953
+1180,Emp_180,HR,Female,Engineer,Masters,42,113190,10664,No,123854
+1181,Emp_181,HR,Male,Consultant,Masters,45,38895,19126,,58021
+1182,Emp_182,HR,Male,Analyst,High School,54,119087,17894,No,136981
+1183,Emp_183,IT,Male,Consultant,PhD,39,106912,10154,No,117066
+1184,Emp_184,Operations,Female,Executive,High School,49,20370,27208,Yes,47578
+1185,Emp_185,HR,Female,Analyst,PhD,53,20486,18767,Yes,39253
+1186,Emp_186,Sales,Male,Engineer,PhD,33,43762,25043,No,68805
+1187,Emp_187,Marketing,Male,Analyst,Bachelors,48,46613,20226,No,66839
+1188,Emp_188,HR,Male,Consultant,Bachelors,31,23196,6525,No,29721
+1189,Emp_189,IT,Male,Manager,High School,53,114937,5760,Yes,120697
+1190,Emp_190,Operations,Female,Analyst,PhD,47,96349,21978,,118327
+1191,Emp_191,IT,Male,Engineer,Masters,46,84839,28576,Yes,113415
+1192,Emp_192,HR,Male,Executive,Bachelors,32,61916,18880,No,80796
+1193,Emp_193,Operations,Male,Manager,Masters,44,28572,6055,No,34627
+1194,Emp_194,Marketing,Male,Executive,High School,55,48225,15046,Yes,63271
+1195,Emp_195,HR,Male,Analyst,Bachelors,44,65853,8083,Yes,73936
+1196,Emp_196,IT,Male,Consultant,Bachelors,50,69390,20678,No,90068
+1197,Emp_197,Finance,Male,Consultant,PhD,52,52275,17108,,69383
+1198,Emp_198,Sales,Female,Engineer,High School,28,92379,25059,No,117438
+1199,Emp_199,IT,Female,Consultant,PhD,54,21105,14650,No,35755
+1200,Emp_200,Operations,Female,Manager,Bachelors,42,79896,10957,No,90853
+1201,Emp_201,HR,,Consultant,High School,23,63209,10255,Yes,73464
+1202,Emp_202,Sales,Male,Engineer,Bachelors,39,117175,14411,No,131586
+1203,Emp_203,HR,Female,Analyst,High School,54,62487,25612,No,88099
+1204,Emp_204,Operations,Female,Analyst,Bachelors,58,38051,21344,No,59395
+1205,Emp_205,HR,Male,Consultant,Masters,55,114244,25565,No,139809
+1206,Emp_206,Finance,Male,Executive,Masters,41,97400,14691,Yes,112091
+1207,Emp_207,Sales,Female,Analyst,PhD,56,86961,23214,No,110175
+1208,Emp_208,Sales,Female,Consultant,Masters,39,80156,8395,No,88551
+1209,Emp_209,I.T,Male,Engineer,Bachelors,45,77175,6203,No,83378
+1210,Emp_210,Finance,Female,Consultant,Bachelors,29,26849,24194,No,51043
+1211,Emp_211,IT,Male,Analyst,Masters,51,38976,24476,No,63452
+1212,Emp_212,HR,Male,Engineer,PhD,31,119794,8044,No,127838
+1213,Emp_213,Marketing,Male,Consultant,Masters,44,76866,27455,No,104321
+1214,Emp_214,,Male,Manager,High School,32,67078,12272,No,79350
+1215,Emp_215,HR,Female,Engineer,High School,23,51113,26057,No,77170
+1216,Emp_216,IT,Male,Manager,High School,47,35401,8514,No,43915
+1217,Emp_217,HR,Male,Executive,Masters,57,32884,14990,No,47874
+1218,Emp_218,Finance,Female,Engineer,Masters,54,,11192,Yes,
+1219,Emp_219,Finance,Male,Manager,Masters,34,57563,15767,Yes,73330
+1220,Emp_220,Sales,Female,Analyst,High School,46,54414,21528,No,75942
+1221,Emp_221,Operations,Female,Analyst,PhD,25,36142,12507,No,48649
+1222,Emp_222,Marketing,,Executive,Bachelors,40,91492,9857,No,101349
+1223,Emp_223,HR,Male,Engineer,Masters,39,99464,17118,No,116582
+1224,Emp_224,HR,Female,Engineer,PhD,58,95257,22761,Yes,118018
+1225,Emp_225,IT,Female,Engineer,Bachelors,51,96693,8146,No,104839
+1226,Emp_226,Operations,Male,Executive,Bachelors,40,55135,26408,No,81543
+1227,Emp_227,Finance,Female,Engineer,Bachelors,44,92232,22177,No,114409
+1228,Emp_228,Marketing,Female,Analyst,PhD,37,47862,10756,Yes,58618
+1229,Emp_229,Sales,Female,Manager,PhD,22,25190,9414,Yes,34604
+1230,Emp_230,Finance,Female,Analyst,High School,33,90199,22494,No,112693
+1231,Emp_231,Operations,Female,Analyst,PhD,45,24331,27056,Yes,51387
+1232,Emp_232,Sales,Male,Manager,PhD,55,72186,25437,Yes,97623
+1233,Emp_233,IT,Female,Analyst,PhD,29,64648,8937,Yes,73585
+1234,Emp_234,IT,Female,Executive,Bachelors,39,48549,8963,No,57512
+1235,Emp_235,,Male,Manager,Masters,26,,26326,No,
+1236,Emp_236,Operations,Male,Analyst,High School,47,45761,10897,No,56658
+1237,Emp_237,Marketing,Male,Consultant,Masters,51,23262,13974,No,37236
+1238,Emp_238,Sales,Female,Analyst,Masters,34,71259,19377,No,90636
+1239,Emp_239,Finance,Male,Executive,PhD,40,92572,22500,Yes,115072
+1240,Emp_240,Operations,Female,Engineer,High School,50,73472,21056,No,94528
+1241,Emp_241,Operations,Female,Analyst,Masters,24,107858,6750,No,114608
+1242,Emp_242,IT,Male,Engineer,Masters,47,104667,9027,No,113694
+1243,Emp_243,HR,Male,Consultant,High School,33,-20000,16528,No,-3472
+1244,Emp_244,HR,Female,Analyst,PhD,23,93508,10745,Yes,104253
+1245,Emp_245,Sales,Male,Manager,Masters,32,100865,26448,No,127313
+1246,Emp_246,IT,Female,Engineer,Bachelors,49,70617,14679,No,85296
+1247,Emp_247,Operations,Male,Consultant,Masters,39,106029,10938,Yes,116967
+1248,Emp_248,Marketing,Male,Manager,Bachelors,34,38595,17150,No,55745
+1249,Emp_249,IT,Male,Manager,PhD,58,107459,18406,No,125865
+1250,Emp_250,Sales,Female,Manager,Masters,43,80148,24781,No,104929
+1251,Emp_251,,Male,Manager,High School,33,66926,29649,,96575
+1252,Emp_252,IT,Female,Analyst,High School,23,95271,22743,Yes,118014
+1253,Emp_253,Sales,Female,Analyst,Masters,58,54457,9853,Yes,64310
+1254,Emp_254,IT,Female,Analyst,PhD,28,62531,23325,Yes,85856
+1255,Emp_255,Finance,Female,Consultant,PhD,47,93263,8148,No,101411
+1256,Emp_256,IT,Male,Consultant,High School,47,93300,21243,Yes,114543
+1257,Emp_257,IT,Female,Consultant,Masters,45,83171,12933,No,96104
+1258,Emp_258,Sales,Female,Executive,PhD,33,65771,14436,Yes,80207
+1259,Emp_259,Sales,Male,Consultant,High School,37,,22669,No,
+1260,Emp_260,HR,Female,Analyst,Bachelors,44,86354,11474,No,97828
+1261,Emp_261,HR,Male,Analyst,Masters,30,57289,19679,No,76968
+1262,Emp_262,Finance,Female,Executive,Bachelors,53,53892,16228,No,70120
+1263,Emp_263,HR,Male,Executive,Bachelors,36,91196,5770,,96966
+1264,Emp_264,IT,Female,Consultant,PhD,58,115057,6843,No,121900
+1265,Emp_265,Sales,Male,Engineer,PhD,34,58409,5073,No,63482
+1266,Emp_266,HR,Female,Executive,PhD,26,54470,23044,No,77514
+1267,Emp_267,HR,Female,Manager,Masters,32,38385,21059,No,59444
+1268,Emp_268,Finance,Male,Analyst,Bachelors,31,43296,25733,No,69029
+1269,Emp_269,Operations,Male,Manager,Masters,34,81716,28486,No,110202
+1270,Emp_270,Finance,Male,Analyst,PhD,36,109152,13000,No,122152
+1271,Emp_271,IT,Male,Analyst,Bachelors,28,46382,25202,No,71584
+1272,Emp_272,Sales,Female,Executive,Masters,49,96675,18273,No,114948
+1273,Emp_273,Finance,Female,Executive,Masters,53,117596,21121,No,138717
+1274,Emp_274,HR,Male,Manager,High School,56,42419,5331,Yes,47750
+1275,Emp_275,Sales,Female,Analyst,Masters,36,113321,22805,No,136126
+1276,Emp_276,Sales,Male,Manager,PhD,57,101238,12512,No,113750
+1277,Emp_277,HR,Male,Engineer,Masters,42,114753,28274,No,143027
+1278,Emp_278,Finance,Female,Manager,Bachelors,27,59291,9931,Yes,69222
+1279,Emp_279,HR,Female,Consultant,Masters,22,32397,17742,No,50139
+1280,Emp_280,Operations,,Manager,High School,25,77888,27409,No,105297
+1281,Emp_281,Sales,Female,Consultant,Bachelors,32,55169,18426,Yes,73595
+1282,Emp_282,Marketing,Female,Consultant,Bachelors,47,82182,25792,No,107974
+1283,Emp_283,Marketing,Female,Consultant,High School,58,,10113,No,
+1284,Emp_284,IT,Female,Engineer,PhD,44,62249,13419,No,75668
+1285,Emp_285,HR,Male,Manager,Bachelors,50,48341,7881,Yes,56222
+1286,Emp_286,HR,Male,Manager,PhD,42,95603,18145,Yes,113748
+1287,Emp_287,IT,Male,Engineer,Bachelors,48,66144,18556,No,84700
+1288,Emp_288,IT,Male,Analyst,Bachelors,34,,24249,No,
+1289,Emp_289,IT,Male,Executive,PhD,44,99360,7575,No,106935
+1290,Emp_290,Sales,Female,Manager,Bachelors,37,33444,17714,Yes,51158
+1291,Emp_291,Operations,Male,Executive,PhD,51,65647,11185,Yes,76832
+1292,Emp_292,HR,Male,Engineer,High School,25,118843,13656,No,132499
+1293,Emp_293,Sales,Male,Analyst,PhD,37,30974,10741,No,41715
+1294,Emp_294,IT,Male,Analyst,High School,52,58383,21661,No,80044
+1295,Emp_295,HR,Male,Analyst,Bachelors,46,114826,5065,No,119891
+1296,Emp_296,Sales,Male,Engineer,PhD,33,101552,9262,Yes,110814
+1297,Emp_297,,Male,Consultant,Bachelors,47,117648,10704,No,128352
+1298,Emp_298,Sales,Female,Consultant,PhD,58,114049,20355,No,134404
+1299,Emp_299,Operations,Female,Executive,High School,54,22956,13594,No,36550
+1300,Emp_300,IT,Male,Consultant,High School,49,28077,17175,No,45252
+1301,Emp_301,Operations,Female,Consultant,PhD,30,56490,29373,No,85863
+1302,Emp_302,HR,Female,Analyst,High School,33,75612,17696,No,93308
+1303,Emp_303,IT,Female,Analyst,Bachelors,26,56159,11255,No,67414
+1304,Emp_304,HR,Female,Executive,Bachelors,49,59710,12441,No,72151
+1305,Emp_305,Marketing,Male,Manager,Masters,56,103536,26076,No,129612
+1306,Emp_306,Finance,Female,Executive,High School,26,33806,19986,No,53792
+1307,Emp_307,Operations,Female,Executive,Bachelors,55,98345,18350,No,116695
+1308,Emp_308,Finance,Female,Engineer,PhD,55,100391,19440,No,119831
+1309,Emp_309,Finance,Male,Engineer,High School,34,114924,25803,No,140727
+1310,Emp_310,,Male,Executive,Bachelors,35,26458,12960,No,39418
+1311,Emp_311,IT,Male,Executive,High School,32,55524,27462,No,82986
+1312,Emp_312,Marketing,Male,Executive,PhD,59,26853,22821,Yes,49674
+1313,Emp_313,HR,Male,Consultant,Bachelors,25,60477,28416,No,88893
+1314,Emp_314,Sales,Male,Engineer,Masters,54,52222,27115,No,79337
+1315,Emp_315,HR,Male,Executive,Masters,28,38320,24762,No,63082
+1316,Emp_316,Sales,Female,Analyst,High School,29,114154,18665,No,132819
+1317,Emp_317,HR,Female,Analyst,PhD,58,72243,29968,No,102211
+1318,Emp_318,Operations,Female,Consultant,Bachelors,31,65615,27731,Yes,93346
+1319,Emp_319,Marketing,Male,Consultant,PhD,36,37352,27785,No,65137
+1320,Emp_320,Sales,Male,Manager,Bachelors,59,92833,11629,,104462
+1321,Emp_321,IT,Male,Manager,High School,36,113476,18828,No,132304
+1322,Emp_322,HR,Male,Manager,Bachelors,26,23203,9541,No,32744
+1323,Emp_323,HR,Male,Consultant,PhD,50,59267,12876,Yes,72143
+1324,Emp_324,Sales,Female,Consultant,PhD,40,57941,18311,No,76252
+1325,Emp_325,IT,Female,Consultant,High School,31,102809,29917,Yes,132726
+1326,Emp_326,IT,Male,Analyst,PhD,33,45368,29708,No,75076
+1327,Emp_327,Operations,,Consultant,Bachelors,25,97186,19588,No,116774
+1328,Emp_328,Operations,Male,Analyst,High School,52,50984,21648,No,72632
+1329,Emp_329,Operations,Male,Manager,Bachelors,39,61941,17380,Yes,79321
+1330,Emp_330,Operations,Female,Manager,PhD,37,92918,14877,Yes,107795
+1331,Emp_331,Operations,Male,Manager,High School,57,72683,22818,No,95501
+1332,Emp_332,Operations,Male,Executive,Bachelors,46,20801,26711,Yes,47512
+1333,Emp_333,Marketing,Male,Executive,PhD,44,67965,10097,No,78062
+1334,Emp_334,IT,Male,Engineer,PhD,33,105269,23044,No,128313
+1335,Emp_335,HRR,Female,Engineer,Masters,55,29969,27076,No,57045
+1336,Emp_336,IT,Male,Engineer,PhD,57,55969,23738,No,79707
+1337,Emp_337,IT,Male,Executive,Bachelors,58,102269,29841,No,132110
+1338,Emp_338,Finance,Female,Executive,High School,24,52449,11461,No,63910
+1339,Emp_339,Marketing,Female,Engineer,Masters,30,111679,12044,No,123723
+1340,Emp_340,Operations,Female,Engineer,PhD,39,45705,10497,No,56202
+1341,Emp_341,HR,Male,Consultant,PhD,56,80303,25933,Yes,106236
+1342,Emp_342,Sales,Male,Engineer,PhD,55,48363,27718,No,76081
+1343,Emp_343,HR,Female,Consultant,Bachelors,35,50720,27394,Yes,78114
+1344,Emp_344,Marketing,Female,Analyst,Masters,25,29972,18751,Yes,48723
+1345,Emp_345,Sales,Female,Executive,Bachelors,50,53351,26310,Yes,79661
+1346,Emp_346,Marketing,Female,Engineer,Masters,36,56145,14304,No,70449
+1347,Emp_347,IT,Female,Executive,High School,49,107948,15426,No,123374
+1348,Emp_348,Sales,Female,Executive,Bachelors,37,109614,16058,No,125672
+1349,Emp_349,IT,Male,Executive,Bachelors,33,108116,27449,No,135565
+1350,Emp_350,HR,Male,Analyst,High School,26,76235,16260,No,92495
+1351,Emp_351,HR,Male,Manager,Masters,55,34855,23563,No,58418
+1352,Emp_352,Sales,Female,Engineer,PhD,22,56169,26351,No,82520
+1353,Emp_353,Sales,Female,Manager,High School,53,66404,5634,Yes,72038
+1354,Emp_354,Operations,Female,Manager,PhD,47,39569,25015,No,64584
+1355,Emp_355,Marketing,Female,Manager,PhD,38,74437,15057,Yes,89494
+1356,Emp_356,Operations,Female,Executive,High School,48,68506,18345,No,86851
+1357,Emp_357,Marketing,Female,Consultant,Masters,45,45738,15147,No,60885
+1358,Emp_358,Operations,Male,Executive,PhD,56,26772,26061,No,52833
+1359,Emp_359,IT,Male,Executive,High School,47,110410,23602,No,134012
+1360,Emp_360,Sales,Female,Manager,Bachelors,59,39731,6389,No,46120
+1361,Emp_361,HR,Male,Executive,Bachelors,44,30131,18071,No,48202
+1362,Emp_362,Marketing,Female,Manager,Bachelors,43,86324,16322,No,102646
+1363,Emp_363,Marketing,Male,Consultant,High School,25,74097,9276,No,83373
+1364,Emp_364,HR,Female,Engineer,Bachelors,30,101720,17306,Yes,119026
+1365,Emp_365,Operations,Female,Manager,PhD,25,116433,6249,No,122682
+1366,Emp_366,Marketing,Male,Consultant,Bachelors,28,22889,29024,No,51913
+1367,Emp_367,IT,Male,Engineer,Bachelors,44,29569,27096,,56665
+1368,Emp_368,Sales,Female,Analyst,PhD,23,107193,22629,No,129822
+1369,Emp_369,HR,Female,Manager,Bachelors,45,95677,13245,No,108922
+1370,Emp_370,Sales,,Manager,PhD,52,105192,16102,No,121294
+1371,Emp_371,Marketing,Male,Analyst,Bachelors,52,107154,21226,No,128380
+1372,Emp_372,Marketing,Female,Analyst,PhD,55,97470,15588,No,113058
+1373,Emp_373,HR,Male,Manager,Bachelors,45,108822,5442,No,114264
+1374,Emp_374,IT,Female,Analyst,PhD,47,27612,11976,No,39588
+1375,Emp_375,Finance,Female,Executive,High School,37,71644,9675,No,81319
+1376,Emp_376,HR,Female,Engineer,PhD,34,52069,16803,No,68872
+1377,Emp_377,Finance,Female,Engineer,Bachelors,36,-5000,12953,No,7953
+1378,Emp_378,Operations,Male,Engineer,Bachelors,48,47331,9377,No,56708
+1379,Emp_379,Finance,Male,Executive,Masters,25,75897,15599,No,91496
+1380,Emp_380,IT,Male,Analyst,PhD,37,33934,12058,No,45992
+1381,Emp_381,Operations,Male,Consultant,High School,51,30095,22206,No,52301
+1382,Emp_382,Finance,Male,Analyst,PhD,51,111494,16894,No,128388
+1383,Emp_383,Operations,Male,Manager,PhD,57,38706,7939,No,46645
+1384,Emp_384,Finance,Male,Engineer,High School,24,63516,28480,No,91996
+1385,Emp_385,IT,Female,Analyst,PhD,43,117008,27149,No,144157
+1386,Emp_386,Finance,Male,Consultant,High School,43,54629,6031,No,60660
+1387,Emp_387,Finance,Male,Manager,High School,33,66910,15208,Yes,82118
+1388,Emp_388,Finance,Female,Executive,PhD,42,108540,5562,No,114102
+1389,Emp_389,HR,Male,Executive,PhD,25,40431,15730,Yes,56161
+1390,Emp_390,HR,Male,Consultant,Bachelors,52,76733,21724,No,98457
+1391,Emp_391,HR,Female,Manager,Bachelors,52,60088,25951,Yes,86039
+1392,Emp_392,IT,Male,Engineer,Masters,44,64135,21152,No,85287
+1393,Emp_393,Operations,Male,Analyst,Masters,41,58015,18998,No,77013
+1394,Emp_394,Marketing,Male,Manager,PhD,36,51385,29246,No,80631
+1395,Emp_395,Finance,Female,Executive,High School,44,90199,23680,No,113879
+1396,Emp_396,Finance,Male,Consultant,Masters,49,58677,21618,No,80295
+1397,Emp_397,IT,Male,Consultant,PhD,37,32818,26586,No,59404
+1398,Emp_398,Finance,Female,Analyst,Masters,58,108222,14308,No,122530
+1399,Emp_399,HR,Male,Consultant,High School,42,83001,14609,No,97610
+1400,Emp_400,Marketing,Female,Consultant,PhD,36,43977,22675,No,66652
+1401,Emp_401,Sales,Female,Manager,High School,38,69832,26111,No,95943
+1402,Emp_402,Finance,Male,Engineer,PhD,58,60931,13720,No,74651
+1403,Emp_403,HR,Female,Analyst,Masters,34,103990,15172,No,119162
+1404,Emp_404,Sales,Female,Manager,Bachelors,40,98894,19457,,118351
+1405,Emp_405,Marketing,Male,Engineer,Masters,51,92204,7939,No,100143
+1406,Emp_406,Sales,Female,Manager,Masters,39,65784,19345,No,85129
+1407,Emp_407,HR,Female,Manager,Bachelors,35,29921,21158,No,51079
+1408,Emp_408,Operations,Male,Consultant,Bachelors,57,54959,10435,No,65394
+1409,Emp_409,Operations,,Engineer,PhD,57,52328,28365,No,80693
+1410,Emp_410,Sales,Male,Analyst,PhD,41,28859,10392,No,39251
+1411,Emp_411,IT,Female,Analyst,High School,40,109506,12972,Yes,122478
+1412,Emp_412,Sales,Male,Engineer,High School,28,94408,22617,Yes,117025
+1413,Emp_413,Finance,Female,Consultant,Masters,25,104766,24184,No,128950
+1414,Emp_414,Finance,Female,Executive,Bachelors,55,46708,19799,No,66507
+1415,Emp_415,Operations,Female,Manager,High School,23,38847,24159,No,63006
+1416,Emp_416,IT,Female,Consultant,Masters,26,75989,20052,No,96041
+1417,Emp_417,HR,Female,Engineer,Bachelors,31,112641,11044,No,123685
+1418,Emp_418,Finance,Female,Manager,PhD,53,24922,24871,No,49793
+1419,Emp_419,Operations,Female,Analyst,Masters,34,89928,28767,No,118695
+1420,Emp_420,Marketing,Male,Executive,PhD,26,72335,19415,No,91750
+1421,Emp_421,Operations,Male,Analyst,High School,31,33541,25234,No,58775
+1422,Emp_422,,Female,Engineer,High School,31,39551,26381,Yes,65932
+1423,Emp_423,Finance,Female,Manager,Bachelors,59,39381,22274,No,61655
+1424,Emp_424,Operations,Male,Engineer,Masters,48,75673,18858,No,94531
+1425,Emp_425,HR,Female,Manager,PhD,42,42948,27304,No,70252
+1426,Emp_426,Sales,Male,Consultant,Bachelors,29,112264,22572,No,134836
+1427,Emp_427,Finance,Male,Executive,High School,22,79072,10644,No,89716
+1428,Emp_428,Operations,Male,Consultant,High School,49,87560,22124,Yes,109684
+1429,Emp_429,Operations,Female,Consultant,Masters,35,102249,22753,No,125002
+1430,Emp_430,IT,,Engineer,PhD,42,22486,23384,,45870
+1431,Emp_431,Sales,Male,Executive,Masters,51,86691,22855,No,109546
+1432,Emp_432,Marketing,Male,Manager,PhD,42,30082,22920,No,53002
+1433,Emp_433,HR,Male,Manager,PhD,30,104105,21702,No,125807
+1434,Emp_434,Marketing,Male,Analyst,Masters,38,27086,10153,No,37239
+1435,Emp_435,Sales,Male,Manager,Bachelors,26,87853,6894,Yes,94747
+1436,Emp_436,Sales,Female,Engineer,Masters,52,90027,12991,No,103018
+1437,Emp_437,Sales,Male,Consultant,Masters,59,35916,20439,Yes,56355
+1438,Emp_438,Marketing,Female,Consultant,High School,40,35248,14467,No,49715
+1439,Emp_439,Sales,,Consultant,High School,57,88047,29976,No,118023
+1440,Emp_440,Operations,Female,Executive,Masters,54,44226,10935,No,55161
+1441,Emp_441,Marketing,Female,Manager,Masters,34,45025,22107,No,67132
+1442,Emp_442,Sales,Female,Engineer,High School,35,68380,7329,No,75709
+1443,Emp_443,Operations,Female,Executive,PhD,54,27848,14327,No,42175
+1444,Emp_444,IT,Female,Analyst,Masters,50,34274,7770,Yes,42044
+1445,Emp_445,Sales,Female,Engineer,Bachelors,57,74545,28929,No,103474
+1446,Emp_446,Marketing,Male,Engineer,Bachelors,31,116494,9846,No,126340
+1447,Emp_447,Finance,Female,Engineer,Bachelors,52,55233,21651,Yes,76884
+1448,Emp_448,Sales,Male,Consultant,Masters,27,36304,21276,No,57580
+1449,Emp_449,Finance,Female,Engineer,PhD,22,31294,19633,No,50927
+1450,Emp_450,Operations,Female,Manager,PhD,28,46425,18628,No,65053
+1451,Emp_451,IT,Male,Engineer,High School,48,88711,5569,No,94280
+1452,Emp_452,HR,Female,Consultant,Masters,42,113311,6973,No,120284
+1453,Emp_453,IT,Male,Engineer,PhD,49,29425,7822,No,37247
+1454,Emp_454,Sales,Male,Analyst,Masters,37,111549,25844,No,137393
+1455,Emp_455,Finance,,Analyst,High School,44,113464,5270,No,118734
+1456,Emp_456,Finance,Male,Consultant,High School,41,64990,21320,Yes,86310
+1457,Emp_457,Marketing,Female,Manager,High School,59,,12641,No,
+1458,Emp_458,Finance,Female,Manager,Bachelors,46,88295,13930,No,102225
+1459,Emp_459,Marketing,Male,Executive,Masters,49,36091,11680,No,47771
+1460,Emp_460,Operations,Female,Consultant,High School,26,20002,6257,Yes,26259
+1461,Emp_461,HR,Female,Engineer,Masters,42,70411,13250,No,83661
+1462,Emp_462,Sales,Male,Consultant,Bachelors,39,60958,10370,Yes,71328
+1463,Emp_463,Marketing,Female,Executive,Bachelors,27,115696,9858,No,125554
+1464,Emp_464,HR,Male,Consultant,High School,50,40707,13581,Yes,54288
+1465,Emp_465,Finance,Male,Consultant,High School,40,35248,18491,No,53739
+1466,Emp_466,Finance,Female,Executive,PhD,54,,28383,No,
+1467,Emp_467,HR,Female,Manager,Masters,22,98322,17436,Yes,115758
+1468,Emp_468,Finance,Female,Engineer,High School,24,71720,17870,No,89590
+1469,Emp_469,Operations,Male,Executive,PhD,42,35037,21504,No,56541
+1470,Emp_470,Operations,Male,Analyst,Masters,56,87421,11908,No,99329
+1471,Emp_471,HR,,Manager,High School,24,101867,15844,Yes,117711
+1472,Emp_472,Marketing,Female,Analyst,PhD,46,60612,23687,No,84299
+1473,Emp_473,Marketing,Female,Manager,PhD,59,108031,9861,No,117892
+1474,Emp_474,HR,Female,Engineer,Masters,41,33450,7911,No,41361
+1475,Emp_475,Marketing,Male,Engineer,PhD,55,29491,13991,Yes,43482
+1476,Emp_476,Marketing,Female,Consultant,Masters,42,94804,16572,No,111376
+1477,Emp_477,Operations,Male,Analyst,Masters,44,113293,15298,No,128591
+1478,Emp_478,Marketing,Male,Manager,Masters,27,26791,12236,No,39027
+1479,Emp_479,IT,Female,Engineer,Bachelors,34,48314,10565,No,58879
+1480,Emp_480,Sales,Female,Executive,PhD,44,71883,27915,No,99798
+1481,Emp_481,Finance,,Engineer,Masters,30,114119,22493,No,136612
+1482,Emp_482,IT,Male,Executive,High School,38,107086,11929,No,119015
+1483,Emp_483,Marketing,Female,Manager,Bachelors,23,85629,22634,No,108263
+1484,Emp_484,Operations,Female,Engineer,Bachelors,40,29967,29561,No,59528
+1485,Emp_485,HR,Male,Engineer,PhD,40,101754,23033,No,124787
+1486,Emp_486,Marketing,Female,Manager,Masters,28,,12351,No,
+1487,Emp_487,Operations,Male,Engineer,PhD,41,94163,27295,No,121458
+1488,Emp_488,,Female,Executive,Bachelors,30,24947,24340,,49287
+1489,Emp_489,Marketing,Male,Engineer,Masters,38,59419,19901,No,79320
+1490,Emp_490,HR,Female,Analyst,High School,48,76131,15638,No,91769
+1491,Emp_491,Operations,Female,Consultant,Masters,23,108714,10828,No,119542
+1492,Emp_492,Operations,Male,Executive,Bachelors,57,48876,26378,No,75254
+1493,Emp_493,Operations,Male,Analyst,High School,40,108444,16556,No,125000
+1494,Emp_494,Sales,Female,Manager,Masters,38,39971,27820,No,67791
+1495,Emp_495,Marketing,Male,Executive,High School,26,82539,28998,No,111537
+1496,Emp_496,Sales,Male,Consultant,High School,39,118120,23099,No,141219
+1497,Emp_497,Finance,,Consultant,Bachelors,28,69228,13150,No,82378
+1498,Emp_498,,Male,Manager,High School,38,94495,15107,No,109602
+1499,Emp_499,Marketing,Female,Manager,PhD,57,48261,24867,No,73128
+1500,Emp_500,Sales,Female,Executive,Bachelors,25,81260,29059,No,110319
+1501,Emp_501,HR,Male,Engineer,PhD,59,101371,6757,No,108128
+1502,Emp_502,Operations,Male,Manager,High School,46,104793,23193,No,127986
+1503,Emp_503,Operations,Male,Engineer,PhD,26,23346,26923,Yes,50269
+1504,Emp_504,Marketing,Male,Analyst,Masters,51,116343,27432,Yes,143775
+1505,Emp_505,Finance,Female,Consultant,High School,33,115954,16199,No,132153
+1506,Emp_506,Finance,Female,Engineer,Masters,25,76176,21295,No,97471
+1507,Emp_507,Operations,Male,Consultant,PhD,45,72300,17807,Yes,90107
+1508,Emp_508,Marketing,Male,Engineer,Masters,50,31340,22535,No,53875
+1509,Emp_509,Sales,Male,Analyst,High School,30,53012,10492,No,63504
+1510,Emp_510,Finanace,Female,Manager,Masters,25,55393,28095,No,83488
+1511,Emp_511,Sales,Male,Analyst,PhD,45,95133,11302,No,106435
+1512,Emp_512,Finance,Female,Manager,PhD,35,45557,20929,No,66486
+1513,Emp_513,Finance,Male,Manager,PhD,26,,9747,Yes,
+1514,Emp_514,IT,Female,Consultant,High School,39,93273,19238,No,112511
+1515,Emp_515,Finance,Male,Analyst,PhD,40,37276,13402,No,50678
+1516,Emp_516,HR,Female,Engineer,High School,33,74639,15686,No,90325
+1517,Emp_517,Marketing,Male,Analyst,Masters,39,27310,9681,No,36991
+1518,Emp_518,Marketing,Male,Consultant,PhD,38,55167,23891,No,79058
+1519,Emp_519,Sales,Male,Manager,Masters,51,104880,24347,Yes,129227
+1520,Emp_520,Finance,Female,Consultant,Bachelors,45,30391,8428,No,38819
+1521,Emp_521,HR,Male,Executive,Masters,32,70621,12494,No,83115
+1522,Emp_522,Sales,Female,Executive,Bachelors,56,30892,8955,No,39847
+1523,Emp_523,IT,,Engineer,Masters,44,96733,25089,No,121822
+1524,Emp_524,Sales,Male,Consultant,High School,38,98586,19026,Yes,117612
+1525,Emp_525,Sales,Male,Engineer,Masters,22,56142,25422,No,81564
+1526,Emp_526,Finanace,Male,Engineer,High School,36,65679,14244,Yes,79923
+1527,Emp_527,IT,Female,Executive,High School,53,61615,5713,No,67328
+1528,Emp_528,Sales,Male,Engineer,PhD,30,67553,28644,Yes,96197
+1529,Emp_529,HR,Female,Executive,High School,36,99071,16080,No,115151
+1530,Emp_530,HR,Female,Manager,Bachelors,49,61002,28395,Yes,89397
+1531,Emp_531,Marketing,Male,Consultant,PhD,45,90658,13521,Yes,104179
+1532,Emp_532,IT,Male,Engineer,PhD,56,29852,6746,No,36598
+1533,Emp_533,IT,Male,Executive,Masters,43,25387,22591,No,47978
+1534,Emp_534,Marketing,Male,Analyst,High School,48,117295,22168,Yes,139463
+1535,Emp_535,,Male,Engineer,High School,40,59994,7696,Yes,67690
+1536,Emp_536,IT,Male,Manager,Bachelors,33,53725,17012,Yes,70737
+1537,Emp_537,HR,Female,Manager,Masters,41,92682,19688,No,112370
+1538,Emp_538,HR,Female,Analyst,Masters,22,20560,28457,No,49017
+1539,Emp_539,Finance,Female,Executive,PhD,42,76565,10036,Yes,86601
+1540,Emp_540,hr,Male,Engineer,PhD,22,21312,12127,No,33439
+1541,Emp_541,Sales,Female,Executive,PhD,31,38205,8718,No,46923
+1542,Emp_542,Marketing,Female,Manager,Bachelors,53,31595,27159,No,58754
+1543,Emp_543,Marketing,Female,Executive,Bachelors,43,107566,12910,No,120476
+1544,Emp_544,Sales,Female,Manager,PhD,39,,7693,No,
+1545,Emp_545,Operations,Female,Executive,Masters,53,88187,22009,Yes,110196
+1546,Emp_546,Finance,Male,Analyst,Bachelors,48,95542,20858,No,116400
+1547,Emp_547,Marketing,Male,Consultant,Masters,49,55645,25092,No,80737
+1548,Emp_548,IT,Female,Analyst,Masters,39,,28243,No,
+1549,Emp_549,Finance,Female,Analyst,High School,50,113382,20932,No,134314
+1550,Emp_550,IT,Female,Consultant,PhD,39,107310,12692,No,120002
+1551,Emp_551,HR,Male,Consultant,High School,29,89619,11398,No,101017
+1552,Emp_552,Finance,Male,Engineer,PhD,52,53513,12252,No,65765
+1553,Emp_553,Marketing,Female,Engineer,PhD,55,28749,16721,No,45470
+1554,Emp_554,,Male,Analyst,Masters,28,50783,22939,No,73722
+1555,Emp_555,Finance,Male,Analyst,PhD,57,80645,16825,Yes,97470
+1556,Emp_556,Finance,Female,Manager,Masters,39,102861,9187,No,112048
+1557,Emp_557,Operations,Male,Manager,Masters,59,73175,29151,No,102326
+1558,Emp_558,I.T,Male,Engineer,PhD,30,104216,5036,Yes,109252
+1559,Emp_559,IT,Female,Engineer,Masters,30,82709,23171,Yes,105880
+1560,Emp_560,HR,Male,Manager,Masters,29,37323,11283,No,48606
+1561,Emp_561,Sales,Male,Manager,Masters,56,70762,20202,No,90964
+1562,Emp_562,Finance,Female,Executive,Bachelors,39,108220,13060,No,121280
+1563,Emp_563,Marketing,Male,Executive,Masters,26,84222,13065,Yes,97287
+1564,Emp_564,Finance,Male,Manager,Bachelors,35,54493,8880,No,63373
+1565,Emp_565,Marketing,Female,Executive,Bachelors,49,78328,10932,No,89260
+1566,Emp_566,IT,Female,Consultant,Masters,51,32213,13328,No,45541
+1567,Emp_567,Marketing,Female,Engineer,Masters,25,117367,11333,No,128700
+1568,Emp_568,Sales,Male,Engineer,Bachelors,41,66930,27143,No,94073
+1569,Emp_569,HR,Female,Manager,Bachelors,46,47713,27869,No,75582
+1570,Emp_570,Marketing,Male,Analyst,Masters,49,92723,18870,No,111593
+1571,Emp_571,Marketing,Female,Manager,Masters,33,118336,16268,No,134604
+1572,Emp_572,HR,Male,Executive,PhD,23,52583,10067,No,62650
+1573,Emp_573,Sales,Female,Analyst,Bachelors,35,99944,20616,No,120560
+1574,Emp_574,Finance,Female,Executive,Bachelors,43,42369,17075,No,59444
+1575,Emp_575,Marketing,Female,Consultant,PhD,52,67928,22045,No,89973
+1576,Emp_576,HR,Female,Executive,Bachelors,44,88950,12973,Yes,101923
+1577,Emp_577,IT,Male,Consultant,High School,41,39510,27770,No,67280
+1578,Emp_578,HR,Female,Consultant,Bachelors,59,32120,15002,No,47122
+1579,Emp_579,IT,Female,Executive,PhD,25,119847,12887,No,132734
+1580,Emp_580,Sales,Male,Executive,High School,36,118575,5414,No,123989
+1581,Emp_581,Finance,Female,Consultant,Masters,45,25295,11850,Yes,37145
+1582,Emp_582,HR,Male,Analyst,PhD,46,40460,29918,Yes,70378
+1583,Emp_583,Operations,Female,Consultant,PhD,22,34963,7729,No,42692
+1584,Emp_584,Marketing,Female,Engineer,Masters,28,97116,16929,No,114045
+1585,Emp_585,Sales,Female,Consultant,PhD,52,107822,19988,Yes,127810
+1586,Emp_586,HR,Male,Analyst,Bachelors,33,47328,8897,No,56225
+1587,Emp_587,Marketing,Female,Engineer,Masters,26,104629,7169,No,111798
+1588,Emp_588,HR,Female,Manager,PhD,59,41605,18563,No,60168
+1589,Emp_589,IT,Female,Manager,Masters,33,64813,23262,No,88075
+1590,Emp_590,HR,Male,Analyst,Masters,39,66371,27838,No,94209
+1591,Emp_591,Operations,Male,Consultant,Masters,23,67598,17888,No,85486
+1592,Emp_592,HR,Female,Executive,High School,31,80776,9570,No,90346
+1593,Emp_593,HR,Male,Analyst,PhD,36,92258,6515,Yes,98773
+1594,Emp_594,Operations,Female,Engineer,High School,51,60969,21958,No,82927
+1595,Emp_595,Sales,Female,Engineer,PhD,38,56912,17634,Yes,74546
+1596,Emp_596,HR,Female,Manager,Bachelors,25,58374,24251,Yes,82625
+1597,Emp_597,Operations,Female,Engineer,Bachelors,28,92302,18798,No,111100
+1598,Emp_598,Marketing,Female,Analyst,Bachelors,52,82784,24928,No,107712
+1599,Emp_599,IT,Female,Engineer,PhD,55,69882,9477,No,79359
+1600,Emp_600,IT,Female,Analyst,Masters,27,35928,21455,No,57383
+1601,Emp_601,HR,Male,Executive,Masters,59,41274,24364,No,65638
+1602,Emp_602,Sales,Male,Manager,High School,55,54416,26876,No,81292
+1603,Emp_603,Sales,Male,Engineer,High School,36,106148,14551,No,120699
+1604,Emp_604,Marketing,Male,Analyst,Bachelors,35,80998,26143,No,107141
+1605,Emp_605,HR,Male,Consultant,High School,27,49047,29468,Yes,78515
+1606,Emp_606,IT,Male,Manager,PhD,58,63356,19179,No,82535
+1607,Emp_607,Sales,Male,Executive,PhD,53,57134,5039,No,62173
+1608,Emp_608,HR,Female,Analyst,High School,24,87042,15222,No,102264
+1609,Emp_609,Sales,Female,Executive,High School,24,71310,26757,No,98067
+1610,Emp_610,Operations,Female,Executive,High School,43,100758,28949,,129707
+1611,Emp_611,Sales,Female,Engineer,High School,43,32363,21116,No,53479
+1612,Emp_612,IT,Male,Engineer,Bachelors,31,105149,23284,No,128433
+1613,Emp_613,Finance,Male,Analyst,Bachelors,24,64563,23601,No,88164
+1614,Emp_614,Marketing,Female,Consultant,High School,33,50628,21049,,71677
+1615,Emp_615,Marketing,Female,Analyst,PhD,50,89672,9796,No,99468
+1616,Emp_616,IT,Male,Consultant,Bachelors,38,66246,9606,No,75852
+1617,Emp_617,Sales,Female,Executive,PhD,28,31161,22667,No,53828
+1618,Emp_618,HR,Female,Manager,Masters,34,109110,13775,No,122885
+1619,Emp_619,Sales,Female,Analyst,PhD,23,112438,19864,No,132302
+1620,Emp_620,IT,Female,Analyst,High School,25,22810,19193,Yes,42003
+1621,Emp_621,Marketing,Male,Consultant,Masters,31,79860,19676,No,99536
+1622,Emp_622,Sales,Female,Executive,Bachelors,45,97199,15457,No,112656
+1623,Emp_623,Marketing,Female,Executive,Bachelors,38,91688,22199,No,113887
+1624,Emp_624,HR,Male,Consultant,Masters,27,85548,21044,No,106592
+1625,Emp_625,Marketing,Male,Executive,PhD,40,82363,20066,No,102429
+1626,Emp_626,Marketing,Female,Engineer,Bachelors,26,31162,23895,No,55057
+1627,Emp_627,Finance,Male,Manager,High School,53,107858,5246,No,113104
+1628,Emp_628,Finance,Female,Analyst,Masters,31,93535,26209,No,119744
+1629,Emp_629,Operations,Female,Manager,High School,30,,11516,No,
+1630,Emp_630,Finance,Male,Analyst,Masters,48,90864,21800,No,112664
+1631,Emp_631,Marketing,Female,Engineer,Bachelors,34,23621,18342,No,41963
+1632,Emp_632,IT,Female,Executive,PhD,40,109792,28086,No,137878
+1633,Emp_633,Marketing,Female,Consultant,Masters,42,64433,25101,No,89534
+1634,Emp_634,IT,Female,Engineer,Masters,45,96850,21491,Yes,118341
+1635,Emp_635,IT,Male,Manager,High School,59,86188,14030,No,100218
+1636,Emp_636,Finance,Male,Consultant,Bachelors,25,74951,25897,No,100848
+1637,Emp_637,Sales,Female,Executive,High School,45,101718,6421,No,108139
+1638,Emp_638,HR,Male,Engineer,Bachelors,56,56558,17970,No,74528
+1639,Emp_639,Finance,Female,Consultant,High School,24,35659,12283,No,47942
+1640,Emp_640,Finance,Female,Engineer,Masters,25,54413,20945,No,75358
+1641,Emp_641,Sales,Female,Engineer,High School,58,30435,5255,No,35690
+1642,Emp_642,HR,Female,Executive,PhD,56,73911,28632,No,102543
+1643,Emp_643,Marketing,Female,Analyst,Bachelors,52,48067,16019,No,64086
+1644,Emp_644,Operations,Male,Consultant,Bachelors,46,107794,20487,No,128281
+1645,Emp_645,Operations,Female,Executive,Masters,34,113823,14029,No,127852
+1646,Emp_646,Marketing,Male,Engineer,Bachelors,25,89224,24346,No,113570
+1647,Emp_647,Finance,Male,Executive,PhD,35,93225,7282,No,100507
+1648,Emp_648,HR,Female,Analyst,High School,34,21379,13744,No,35123
+1649,Emp_649,Finance,Female,Consultant,Masters,48,47624,29756,No,77380
+1650,Emp_650,IT,Female,Analyst,PhD,27,111500,22861,No,134361
+1651,Emp_651,Finance,Female,Manager,Bachelors,38,108427,26336,No,134763
+1652,Emp_652,Finance,Female,Consultant,Bachelors,57,77745,27264,No,105009
+1653,Emp_653,,Male,Analyst,PhD,56,71805,14919,No,86724
+1654,Emp_654,Marketing,Female,Engineer,High School,38,32516,18335,No,50851
+1655,Emp_655,Marketing,Female,Consultant,High School,23,99422,26976,No,126398
+1656,Emp_656,Operations,Male,Consultant,Masters,34,105843,28475,No,134318
+1657,Emp_657,IT,Male,Executive,Bachelors,23,44843,5591,Yes,50434
+1658,Emp_658,Marketing,Female,Engineer,PhD,49,25912,11277,Yes,37189
+1659,Emp_659,HR,Male,Manager,High School,47,41514,7260,No,48774
+1660,Emp_660,Operations,Female,Analyst,Masters,43,107359,16139,No,123498
+1661,Emp_661,Sales,Male,Executive,Bachelors,24,77032,5347,Yes,82379
+1662,Emp_662,HR,Male,Analyst,Bachelors,56,48797,29741,No,78538
+1663,Emp_663,HR,Female,Manager,Masters,33,26449,26416,No,52865
+1664,Emp_664,Marketing,Male,Manager,Masters,45,21725,9443,No,31168
+1665,Emp_665,Sales,Male,Consultant,High School,26,101406,16088,No,117494
+1666,Emp_666,Sales,Male,Manager,PhD,41,29304,13774,No,43078
+1667,Emp_667,Operations,Male,Analyst,Bachelors,34,93058,11869,No,104927
+1668,Emp_668,Sales,Male,Engineer,PhD,33,33663,27080,Yes,60743
+1669,Emp_669,IT,Male,Engineer,Bachelors,34,90320,24422,No,114742
+1670,Emp_670,Marketing,,Consultant,Bachelors,31,95008,7845,No,102853
+1671,Emp_671,Sales,Female,Analyst,PhD,54,114488,29248,No,143736
+1672,Emp_672,Operations,Male,Analyst,Masters,37,95591,27993,No,123584
+1673,Emp_673,IT,Female,Manager,High School,56,115044,17386,No,132430
+1674,Emp_674,,Female,Analyst,Bachelors,24,32676,6265,No,38941
+1675,Emp_675,Finance,Female,Executive,Masters,26,45192,17445,No,62637
+1676,Emp_676,IT,Male,Manager,Bachelors,47,44722,17938,No,62660
+1677,Emp_677,Operations,Female,Executive,High School,32,27446,16159,No,43605
+1678,Emp_678,IT,Male,Consultant,Bachelors,28,24725,7274,No,31999
+1679,Emp_679,Marketing,Female,Engineer,High School,31,105597,23854,No,129451
+1680,Emp_680,Marketing,Male,Consultant,High School,55,108207,15482,No,123689
+1681,Emp_681,Finance,Male,Engineer,Bachelors,24,77632,23961,No,101593
+1682,Emp_682,Sales,Female,Consultant,Bachelors,29,86945,25044,No,111989
+1683,Emp_683,Operations,Female,Analyst,High School,52,93741,6068,No,99809
+1684,Emp_684,Finance,Male,Executive,Masters,32,36365,26975,Yes,63340
+1685,Emp_685,Sales,Female,Engineer,PhD,28,85792,19706,No,105498
+1686,Emp_686,Sales,Female,Manager,High School,23,84857,10974,No,95831
+1687,Emp_687,Marketing,Female,Executive,Bachelors,27,35704,15928,Yes,51632
+1688,Emp_688,HR,Male,Manager,Bachelors,53,70575,26213,Yes,96788
+1689,Emp_689,,Male,Executive,Masters,41,49902,6950,No,56852
+1690,Emp_690,IT,Female,Executive,PhD,55,21195,29667,Yes,50862
+1691,Emp_691,Marketing,Female,Consultant,High School,37,73517,24477,Yes,97994
+1692,Emp_692,Sales,Female,Engineer,High School,46,54012,15411,No,69423
+1693,Emp_693,Operations,Male,Engineer,PhD,33,31415,26695,Yes,58110
+1694,Emp_694,HR,Male,Executive,High School,28,59534,18388,No,77922
+1695,Emp_695,Sales,Female,Analyst,PhD,38,41686,22771,No,64457
+1696,Emp_696,HR,Female,Analyst,Bachelors,32,97198,9274,No,106472
+1697,Emp_697,HR,Female,Manager,PhD,27,48743,7285,No,56028
+1698,Emp_698,HR,Female,Manager,High School,44,52161,24590,No,76751
+1699,Emp_699,Operations,Female,Consultant,PhD,48,81313,24308,No,105621
+1700,Emp_700,Marketing,Female,Executive,Masters,27,22402,12045,No,34447
+1701,Emp_701,Operations,Male,Manager,Bachelors,59,83190,29855,No,113045
+1702,Emp_702,Finance,Female,Manager,Bachelors,23,72551,6618,No,79169
+1703,Emp_703,Sales,Male,Executive,PhD,43,33275,15979,No,49254
+1704,Emp_704,Marketing,Female,Consultant,High School,41,48182,13562,No,61744
+1705,Emp_705,Marketing,Female,Manager,Masters,46,34915,27280,No,62195
+1706,Emp_706,Marketing,Male,Consultant,Bachelors,36,20909,17026,No,37935
+1707,Emp_707,Marketing,Male,Engineer,Bachelors,50,85908,12843,No,98751
+1708,Emp_708,Operations,Male,Consultant,High School,29,42620,14895,No,57515
+1709,Emp_709,Marketing,Male,Analyst,High School,58,54112,28447,No,82559
+1710,Emp_710,IT,Female,Analyst,Masters,54,94051,29879,Yes,123930
+1711,Emp_711,Sales,Male,Consultant,PhD,43,22431,16966,No,39397
+1712,Emp_712,Marketing,Female,Analyst,High School,26,106590,22732,No,129322
+1713,Emp_713,Sales,Male,Engineer,PhD,39,82175,26940,No,109115
+1714,Emp_714,IT,Female,Executive,Masters,59,52624,10289,Yes,62913
+1715,Emp_715,IT,Female,Analyst,PhD,58,96121,23806,No,119927
+1716,Emp_716,Sales,Female,Analyst,Bachelors,51,81264,25012,No,106276
+1717,Emp_717,HR,Female,Consultant,PhD,52,51958,23812,No,75770
+1718,Emp_718,Finance,Female,Engineer,Masters,31,21695,8033,No,29728
+1719,Emp_719,HR,Female,Executive,Masters,36,,27541,No,
+1720,Emp_720,,Male,Consultant,Masters,39,119323,13860,No,133183
+1721,Emp_721,Operations,Female,Consultant,PhD,44,64225,12813,No,77038
+1722,Emp_722,HR,Male,Engineer,Bachelors,54,21403,22798,No,44201
+1723,Emp_723,Marketing,Male,Executive,High School,37,103346,18860,No,122206
+1724,Emp_724,Operations,Female,Engineer,Bachelors,59,,28092,No,
+1725,Emp_725,Operations,Male,Executive,PhD,56,58636,19294,No,77930
+1726,Emp_726,IT,Female,Engineer,PhD,55,30839,28019,Yes,58858
+1727,Emp_727,HR,Male,Consultant,High School,49,85546,8621,No,94167
+1728,Emp_728,,Female,Consultant,PhD,23,67829,26699,No,94528
+1729,Emp_729,Sales,Male,Manager,Masters,51,29230,22138,No,51368
+1730,Emp_730,Finance,Female,Analyst,Masters,34,71977,7347,No,79324
+1731,Emp_731,Operations,Female,Engineer,Masters,37,60232,19882,No,80114
+1732,Emp_732,Sales,Female,Manager,Masters,26,,22110,No,
+1733,Emp_733,Sales,Female,Analyst,Masters,49,45651,9923,No,55574
+1734,Emp_734,,Male,Engineer,PhD,41,117919,24033,No,141952
+1735,Emp_735,Finance,Female,Executive,High School,45,59963,20611,No,80574
+1736,Emp_736,Sales,Male,Analyst,High School,48,75872,20367,Yes,96239
+1737,Emp_737,Sales,Male,Consultant,Masters,51,,24199,No,
+1738,Emp_738,Finance,Male,Manager,PhD,48,33739,14066,No,47805
+1739,Emp_739,Finance,Female,Analyst,Bachelors,47,83294,8279,No,91573
+1740,Emp_740,Sales,Male,Analyst,Bachelors,28,68356,24368,No,92724
+1741,Emp_741,Finance,Male,Consultant,PhD,59,21789,8807,No,30596
+1742,Emp_742,Sales,Male,Engineer,Masters,26,39420,29260,Yes,68680
+1743,Emp_743,Sales,Female,Executive,High School,44,,27483,No,
+1744,Emp_744,Marketing,Female,Consultant,PhD,49,57606,18965,No,76571
+1745,Emp_745,HR,Male,Executive,Bachelors,55,58640,21123,No,79763
+1746,Emp_746,Sales,Female,Engineer,Bachelors,36,64135,21991,No,86126
+1747,Emp_747,IT,Female,Analyst,Bachelors,53,57067,27553,No,84620
+1748,Emp_748,Operations,Male,Executive,Masters,47,78420,29174,Yes,107594
+1749,Emp_749,HR,Male,Manager,Bachelors,52,37357,26957,No,64314
+1750,Emp_750,HR,Female,Manager,PhD,40,59851,5634,No,65485
+1751,Emp_751,HR,Male,Consultant,PhD,30,58262,17771,No,76033
+1752,Emp_752,Marketing,Female,Engineer,Bachelors,50,96853,22458,No,119311
+1753,Emp_753,Sales,Female,Consultant,PhD,25,78643,23298,No,101941
+1754,Emp_754,Marketing,Female,Consultant,Bachelors,24,41534,19340,No,60874
+1755,Emp_755,Sales,Female,Consultant,Bachelors,50,111270,5588,Yes,116858
+1756,Emp_756,Marketing,Female,Manager,High School,32,52872,8231,No,61103
+1757,Emp_757,Marketing,Female,Manager,Masters,54,27689,11351,No,39040
+1758,Emp_758,Operations,Male,Consultant,Masters,59,89103,8838,No,97941
+1759,Emp_759,IT,Male,Manager,High School,32,106268,6973,No,113241
+1760,Emp_760,Marketing,Female,Engineer,High School,48,106310,19346,Yes,125656
+1761,Emp_761,Operations,Female,Consultant,Masters,54,108731,10044,No,118775
+1762,Emp_762,Finance,Female,Manager,Bachelors,42,57412,15247,No,72659
+1763,Emp_763,IT,Male,Executive,Bachelors,52,67734,16672,No,84406
+1764,Emp_764,Marketing,Female,Consultant,Masters,59,107793,15271,No,123064
+1765,Emp_765,HR,Male,Consultant,Bachelors,23,89930,27487,No,117417
+1766,Emp_766,Finance,Female,Engineer,High School,48,,11683,No,
+1767,Emp_767,Finance,Female,Analyst,Bachelors,57,97924,27221,No,125145
+1768,Emp_768,Operations,Male,Analyst,Bachelors,32,31319,16244,No,47563
+1769,Emp_769,Finance,Male,Engineer,PhD,39,26475,11783,No,38258
+1770,Emp_770,IT,Female,Engineer,PhD,22,117091,10594,Yes,127685
+1771,Emp_771,Marketing,Female,Engineer,PhD,56,103694,8822,Yes,112516
+1772,Emp_772,Marketing,Female,Analyst,Bachelors,56,34728,8389,No,43117
+1773,Emp_773,HR,Male,Engineer,Masters,52,49545,10914,No,60459
+1774,Emp_774,Operations,Male,Manager,High School,49,116636,23164,No,139800
+1775,Emp_775,HR,Male,Consultant,Bachelors,22,101686,8688,No,110374
+1776,Emp_776,Finance,Male,Consultant,Masters,46,118750,19683,No,138433
+1777,Emp_777,HR,Male,Executive,Bachelors,59,118412,18080,No,136492
+1778,Emp_778,IT,Male,Executive,High School,41,81756,14916,No,96672
+1779,Emp_779,,Female,Consultant,Bachelors,24,88775,28595,No,117370
+1780,Emp_780,Finance,Female,Manager,High School,23,58699,10037,No,68736
+1781,Emp_781,HR,Male,Analyst,Bachelors,39,56821,18453,No,75274
+1782,Emp_782,Operations,Female,Analyst,High School,31,50615,27703,No,78318
+1783,Emp_783,IT,Female,Manager,Bachelors,26,33746,13640,No,47386
+1784,Emp_784,IT,Male,Analyst,High School,30,106457,5081,No,111538
+1785,Emp_785,HR,Female,Engineer,PhD,23,42745,11278,No,54023
+1786,Emp_786,Marketing,Male,Consultant,Bachelors,55,21245,21078,No,42323
+1787,Emp_787,HR,Male,Consultant,Bachelors,59,44853,28383,No,73236
+1788,Emp_788,Finance,Female,Manager,Masters,52,47632,20536,Yes,68168
+1789,Emp_789,HR,Male,Analyst,Masters,31,32856,22790,No,55646
+1790,Emp_790,IT,Male,Executive,High School,33,76893,12410,No,89303
+1791,Emp_791,HR,Male,Executive,Bachelors,57,90641,20926,No,111567
+1792,Emp_792,Marketing,Male,Analyst,High School,42,88049,20500,Yes,108549
+1793,Emp_793,Operations,Male,Executive,PhD,27,78182,6480,No,84662
+1794,Emp_794,Sales,Male,Manager,Masters,24,22801,14271,Yes,37072
+1795,Emp_795,HR,Male,Manager,High School,31,117881,8598,No,126479
+1796,Emp_796,Marketing,Male,Analyst,High School,26,99431,20032,No,119463
+1797,Emp_797,Marketing,Female,Executive,Masters,47,59749,12993,No,72742
+1798,Emp_798,Operations,Female,Manager,Bachelors,42,93757,25567,No,119324
+1799,Emp_799,IT,Female,Manager,High School,47,75654,25064,No,100718
+1800,Emp_800,Marketing,,Engineer,Masters,59,91574,15895,No,107469
+1801,Emp_801,Marketing,Male,Engineer,Bachelors,47,117567,20367,Yes,137934
+1802,Emp_802,Marketing,Female,Manager,PhD,29,75381,12644,No,88025
+1803,Emp_803,Marketing,Female,Analyst,Masters,26,78601,25694,Yes,104295
+1804,Emp_804,Finance,Female,Consultant,High School,36,35082,16948,No,52030
+1805,Emp_805,Finance,Male,Consultant,PhD,37,34648,23142,No,57790
+1806,Emp_806,IT,Female,Manager,Bachelors,22,20364,7599,No,27963
+1807,Emp_807,HR,Female,Manager,Bachelors,37,54568,27000,No,81568
+1808,Emp_808,Marketing,Male,Manager,Masters,58,99646,10813,Yes,110459
+1809,Emp_809,Operations,Female,Analyst,Masters,24,91494,8853,No,100347
+1810,Emp_810,HR,Male,Engineer,Masters,52,94632,23676,No,118308
+1811,Emp_811,Operations,Male,Manager,Bachelors,34,27436,6501,No,33937
+1812,Emp_812,HR,Male,Manager,PhD,37,106713,13422,No,120135
+1813,Emp_813,IT,Female,Executive,Bachelors,42,46754,12550,No,59304
+1814,Emp_814,Marketing,Female,Analyst,High School,23,80194,9250,,89444
+1815,Emp_815,Marketing,Male,Manager,Bachelors,48,44544,11991,No,56535
+1816,Emp_816,Sales,Fem,Executive,High School,59,80180,21498,No,101678
+1817,Emp_817,,Female,Consultant,PhD,47,83295,9406,,92701
+1818,Emp_818,HR,Female,Manager,Masters,59,32638,23731,Yes,56369
+1819,Emp_819,HR,Female,Manager,Masters,46,85715,6041,Yes,91756
+1820,Emp_820,,Male,Executive,Bachelors,32,89409,11927,No,101336
+1821,Emp_821,Sales,Female,Analyst,Masters,29,103106,21395,Yes,124501
+1822,Emp_822,,Male,Manager,PhD,29,37157,29364,,66521
+1823,Emp_823,Finance,Male,Consultant,Masters,54,65565,12871,No,78436
+1824,Emp_824,Finance,Female,Manager,Bachelors,28,89996,11375,No,101371
+1825,Emp_825,Operations,Male,Consultant,PhD,59,85888,28482,No,114370
+1826,Emp_826,Operations,Female,Engineer,High School,42,76095,8676,No,84771
+1827,Emp_827,IT,Female,Engineer,Bachelors,29,84947,27493,Yes,112440
+1828,Emp_828,IT,Male,Consultant,High School,42,,18017,No,
+1829,Emp_829,Finance,Male,Analyst,PhD,41,90880,26781,No,117661
+1830,Emp_830,Sales,Male,Manager,Bachelors,29,24507,8065,No,32572
+1831,Emp_831,HR,Male,Manager,Bachelors,52,63988,7036,No,71024
+1832,Emp_832,Operations,Female,Engineer,PhD,50,118421,8046,Yes,126467
+1833,Emp_833,Sales,Female,Consultant,Masters,30,36865,21924,No,58789
+1834,Emp_834,Marketing,Female,Manager,Bachelors,36,47213,5076,Yes,52289
+1835,Emp_835,Operations,Male,Manager,Bachelors,51,75954,24451,Yes,100405
+1836,Emp_836,Operations,Male,Analyst,High School,47,77450,20880,No,98330
+1837,Emp_837,IT,Male,Executive,Masters,31,24477,21407,No,45884
+1838,Emp_838,HR,,Engineer,High School,50,82222,26518,No,108740
+1839,Emp_839,HR,Male,Engineer,High School,37,26533,22059,No,48592
+1840,Emp_840,Marketing,Female,Executive,Masters,57,69395,28052,No,97447
+1841,Emp_841,Marketing,Male,Manager,Masters,41,43396,9267,No,52663
+1842,Emp_842,Operations,Female,Analyst,PhD,58,32755,10988,No,43743
+1843,Emp_843,Finance,Female,Analyst,Masters,43,20865,29036,No,49901
+1844,Emp_844,IT,Male,Engineer,Bachelors,28,31173,13680,No,44853
+1845,Emp_845,IT,Male,Analyst,Masters,44,78905,6485,No,85390
+1846,Emp_846,Operations,Female,Executive,PhD,50,58097,19713,No,77810
+1847,Emp_847,Sales,Female,Manager,PhD,37,53371,25043,No,78414
+1848,Emp_848,Finance,Male,Executive,PhD,59,31254,7419,No,38673
+1849,Emp_849,Operations,Male,Consultant,Masters,49,24018,29124,No,53142
+1850,Emp_850,Finance,Female,Engineer,Masters,59,25192,28527,No,53719
+1851,Emp_851,Finance,Male,Analyst,High School,52,22015,20312,No,42327
+1852,Emp_852,Finance,Female,Consultant,High School,35,88916,8495,No,97411
+1853,Emp_853,Operations,Female,Analyst,Bachelors,54,48343,22140,No,70483
+1854,Emp_854,IT,Male,Manager,High School,30,89306,15716,No,105022
+1855,Emp_855,IT,Male,Manager,Bachelors,48,25829,17442,No,43271
+1856,Emp_856,Finance,Male,Manager,PhD,45,54381,29832,No,84213
+1857,Emp_857,Sales,Male,Analyst,High School,34,101081,23163,No,124244
+1858,Emp_858,HR,Male,Consultant,Masters,47,38263,17961,No,56224
+1859,Emp_859,Operations,Female,Manager,High School,50,73260,15307,Yes,88567
+1860,Emp_860,HR,Female,Consultant,Bachelors,49,63306,11487,No,74793
+1861,Emp_861,Sales,Male,Analyst,High School,49,111211,14664,No,125875
+1862,Emp_862,Operations,Male,Consultant,PhD,29,78418,21360,No,99778
+1863,Emp_863,Finance,Male,Analyst,Masters,44,110898,21642,No,132540
+1864,Emp_864,IT,Female,Analyst,Bachelors,50,20148,9075,No,29223
+1865,Emp_865,HR,Male,Engineer,Masters,26,21754,29882,No,51636
+1866,Emp_866,Marketing,Male,Analyst,Masters,28,46745,29398,Yes,76143
+1867,Emp_867,Marketing,Female,Analyst,Bachelors,57,92914,22502,No,115416
+1868,Emp_868,Sales,Female,Executive,Masters,48,75833,20285,No,96118
+1869,Emp_869,Finance,Male,Manager,Masters,23,40140,12631,No,52771
+1870,Emp_870,HR,Male,Engineer,High School,46,94907,8017,Yes,102924
+1871,Emp_871,Finance,Male,Engineer,Masters,30,80653,25725,No,106378
+1872,Emp_872,HR,Female,Engineer,Masters,48,112535,23042,Yes,135577
+1873,Emp_873,Sales,Male,Executive,Masters,22,81521,29762,No,111283
+1874,Emp_874,Sales,Male,Analyst,Masters,44,98315,23181,Yes,121496
+1875,Emp_875,Marketing,Male,Manager,Bachelors,31,51075,5784,No,56859
+1876,Emp_876,Finance,Female,Consultant,PhD,46,50697,10691,No,61388
+1877,Emp_877,Operations,Female,Analyst,High School,24,74544,20765,No,95309
+1878,Emp_878,Marketing,Male,Executive,Masters,27,29795,8196,Yes,37991
+1879,Emp_879,Finance,Male,Analyst,Masters,27,84555,14552,No,99107
+1880,Emp_880,Marketing,Female,Analyst,Bachelors,23,72204,13532,Yes,85736
+1881,Emp_881,Operations,Female,Executive,PhD,39,89754,21946,No,111700
+1882,Emp_882,IT,Female,Engineer,Masters,44,84860,9746,No,94606
+1883,Emp_883,IT,Female,Engineer,Bachelors,23,71529,7999,No,79528
+1884,Emp_884,IT,Female,Manager,High School,33,31672,22577,No,54249
+1885,Emp_885,IT,Female,Manager,High School,43,74238,16302,Yes,90540
+1886,Emp_886,HR,Female,Engineer,Masters,58,116578,21452,No,138030
+1887,Emp_887,IT,Female,Consultant,Masters,41,55950,20595,No,76545
+1888,Emp_888,Operations,Female,Analyst,PhD,45,31009,27063,No,58072
+1889,Emp_889,Sales,Male,Consultant,PhD,41,67096,23812,No,90908
+1890,Emp_890,Sales,Male,Analyst,Masters,22,39544,11200,No,50744
+1891,Emp_891,,Male,Engineer,Bachelors,22,75728,10396,Yes,86124
+1892,Emp_892,IT,Female,Manager,PhD,38,49381,28377,No,77758
+1893,Emp_893,IT,Male,Manager,Masters,22,45287,18410,No,63697
+1894,Emp_894,IT,Female,Consultant,PhD,51,84610,18203,No,102813
+1895,Emp_895,Marketing,Female,Manager,Masters,24,88122,8598,No,96720
+1896,Emp_896,Finance,Male,Engineer,High School,32,88184,15564,No,103748
+1897,Emp_897,Marketing,Female,Consultant,Masters,45,60081,17748,Yes,77829
+1898,Emp_898,Finance,Male,Analyst,High School,43,103637,21957,No,125594
+1899,Emp_899,IT,Male,Manager,PhD,47,65312,25598,No,90910
+1900,Emp_900,IT,Male,Executive,Masters,34,107228,12636,No,119864
+1901,Emp_901,Marketing,Female,Manager,PhD,22,92943,22862,No,115805
+1902,Emp_902,Marketing,Male,Analyst,High School,45,102790,15265,No,118055
+1903,Emp_903,Finance,Female,Consultant,Masters,31,100770,14705,No,115475
+1904,Emp_904,Sales,Male,Analyst,PhD,56,72726,27511,No,100237
+1905,Emp_905,Finance,Male,Executive,High School,45,,19298,Yes,
+1906,Emp_906,Marketing,Male,Engineer,PhD,49,49480,28060,No,77540
+1907,Emp_907,Operations,Female,Manager,Bachelors,57,67780,23580,No,91360
+1908,Emp_908,Marketing,Female,Consultant,High School,37,77138,14703,No,91841
+1909,Emp_909,Slaes,Female,Engineer,High School,37,110382,18336,No,128718
+1910,Emp_910,HR,Male,Analyst,High School,38,62503,13166,No,75669
+1911,Emp_911,Marketing,Male,Consultant,Masters,36,77893,21116,Yes,99009
+1912,Emp_912,HR,Female,Engineer,Masters,37,66193,11050,No,77243
+1913,Emp_913,Sales,Female,Consultant,Masters,36,81358,16184,No,97542
+1914,Emp_914,Finance,Female,Executive,Bachelors,55,100857,26034,No,126891
+1915,Emp_915,Operations,Female,Executive,Bachelors,32,98182,17712,No,115894
+1916,Emp_916,Finance,Female,Manager,High School,22,42117,13484,No,55601
+1917,Emp_917,HR,Female,Manager,Bachelors,36,79056,25910,Yes,104966
+1918,Emp_918,Operations,Male,Executive,PhD,47,78706,25796,No,104502
+1919,Emp_919,Finance,Female,Consultant,High School,25,90429,26827,No,117256
+1920,Emp_920,Marketing,Male,Executive,High School,26,29476,7593,No,37069
+1921,Emp_921,IT,Male,Manager,PhD,56,102806,15315,No,118121
+1922,Emp_922,HR,Female,Executive,High School,34,75006,20200,No,95206
+1923,Emp_923,Finance,,Executive,Bachelors,31,107238,14107,No,121345
+1924,Emp_924,HR,Male,Consultant,Masters,32,89918,28236,No,118154
+1925,Emp_925,HR,Female,Engineer,PhD,39,83155,28013,No,111168
+1926,Emp_926,Operations,Female,Manager,Bachelors,55,87321,8869,No,96190
+1927,Emp_927,Operations,Male,Consultant,PhD,44,65798,20447,No,86245
+1928,Emp_928,IT,Male,Executive,PhD,28,97271,12971,No,110242
+1929,Emp_929,Marketing,Male,Executive,High School,24,50177,29206,No,79383
+1930,Emp_930,HR,Female,Engineer,High School,33,116248,7989,No,124237
+1931,Emp_931,Finance,Male,Manager,Bachelors,28,102215,28446,No,130661
+1932,Emp_932,Sales,Female,Manager,PhD,47,63013,10340,Yes,73353
+1933,Emp_933,HR,Male,Analyst,High School,54,102600,14643,Yes,117243
+1934,Emp_934,HR,Male,Manager,High School,58,116099,8823,Yes,124922
+1935,Emp_935,IT,Male,Engineer,PhD,36,73450,18454,No,91904
+1936,Emp_936,Marketing,Female,Analyst,Bachelors,23,118628,8932,Yes,127560
+1937,Emp_937,Sales,Female,Analyst,Bachelors,28,67928,15220,Yes,83148
+1938,Emp_938,Operations,Male,Executive,PhD,53,112403,13554,No,125957
+1939,Emp_939,Operations,Male,Executive,Bachelors,25,65382,7429,No,72811
+1940,Emp_940,Finance,Male,Manager,High School,41,119290,12444,Yes,131734
+1941,Emp_941,Sales,Female,Analyst,PhD,57,105038,15510,No,120548
+1942,Emp_942,Operations,Male,Executive,High School,53,20760,16277,No,37037
+1943,Emp_943,Finance,Female,Engineer,Masters,49,44142,15537,No,59679
+1944,Emp_944,Marketing,Male,Executive,Masters,34,37290,12147,No,49437
+1945,Emp_945,Finance,Male,Executive,Bachelors,22,91035,12631,No,103666
+1946,Emp_946,Operations,Male,Analyst,Masters,56,20364,8598,No,28962
+1947,Emp_947,IT,Male,Analyst,High School,51,76921,9329,No,86250
+1948,Emp_948,IT,Male,Consultant,Masters,57,39797,11718,No,51515
+1949,Emp_949,IT,Male,Engineer,High School,46,52535,14923,No,67458
+1950,Emp_950,Operations,Female,Analyst,Bachelors,37,66300,29602,No,95902
+1951,Emp_951,IT,,Manager,Bachelors,40,67176,18782,No,85958
+1952,Emp_952,Sales,Female,Engineer,High School,22,36105,21476,No,57581
+1953,Emp_953,Marketing,,Engineer,Masters,26,27939,29884,No,57823
+1954,Emp_954,Finance,Male,Analyst,Bachelors,43,99472,5051,No,104523
+1955,Emp_955,Finance,Female,Engineer,PhD,45,62029,21702,No,83731
+1956,Emp_956,Operations,Male,Analyst,Bachelors,58,35863,15184,No,51047
+1957,Emp_957,IT,Female,Executive,Masters,57,98097,17468,No,115565
+1958,Emp_958,IT,Female,Consultant,PhD,57,30447,27072,No,57519
+1959,Emp_959,HR,Male,Executive,Masters,25,116160,20479,No,136639
+1960,Emp_960,Marketing,Female,Analyst,High School,57,66940,28402,No,95342
+1961,Emp_961,Sales,Female,Analyst,PhD,39,97947,12210,No,110157
+1962,Emp_962,Finance,Male,Executive,Masters,37,105001,17934,No,122935
+1963,Emp_963,HR,Female,Manager,PhD,39,39642,8956,No,48598
+1964,Emp_964,HR,Male,Manager,Masters,43,116798,11057,Yes,127855
+1965,Emp_965,Operations,Male,Manager,PhD,23,115899,16210,No,132109
+1966,Emp_966,Finance,Male,Analyst,Masters,42,87643,19590,No,107233
+1967,Emp_967,Operations,Male,Engineer,High School,57,27928,28259,No,56187
+1968,Emp_968,Sales,Female,Analyst,PhD,50,68002,25815,No,93817
+1969,Emp_969,HR,Male,Engineer,PhD,47,104853,18864,No,123717
+1970,Emp_970,HR,Male,Executive,PhD,42,45017,6525,No,51542
+1971,Emp_971,Marketing,Female,Consultant,PhD,38,99064,18277,No,117341
+1972,Emp_972,Sales,Male,Engineer,High School,37,33313,12043,No,45356
+1973,Emp_973,HR,Male,Manager,PhD,52,21559,22662,No,44221
+1974,Emp_974,Sales,Female,Analyst,Bachelors,30,70893,13705,No,84598
+1975,Emp_975,Finance,Female,Executive,High School,52,35167,11125,No,46292
+1976,Emp_976,IT,Female,Manager,Bachelors,35,100879,12874,No,113753
+1977,Emp_977,HR,Female,Executive,PhD,58,58598,17529,No,76127
+1978,Emp_978,Marketing,Female,Consultant,Masters,23,27523,28284,No,55807
+1979,Emp_979,Finance,Female,Analyst,Bachelors,35,69777,19955,No,89732
+1980,Emp_980,Sales,Female,Analyst,PhD,54,48439,7500,No,55939
+1981,Emp_981,Operations,Male,Consultant,Bachelors,56,101060,8464,No,109524
+1982,Emp_982,Finance,Female,Analyst,PhD,41,33285,23643,Yes,56928
+1983,Emp_983,HR,Female,Engineer,PhD,23,30973,20954,No,51927
+1984,Emp_984,Sales,Female,Executive,PhD,40,42694,28880,No,71574
+1985,Emp_985,IT,Male,Manager,Masters,58,55774,24043,Yes,79817
+1986,Emp_986,Finance,Male,Consultant,Bachelors,39,24302,5255,No,29557
+1987,Emp_987,HR,Female,Engineer,High School,37,42391,6502,No,48893
+1988,Emp_988,Marketing,,Manager,High School,25,24611,9656,No,34267
+1989,Emp_989,Operations,Female,Manager,High School,33,29372,15302,No,44674
+1990,Emp_990,Sales,Male,Consultant,High School,50,44312,10430,No,54742
+1991,Emp_991,Finance,Male,Engineer,PhD,28,34080,13598,No,47678
+1992,Emp_992,Finance,Female,Manager,Bachelors,35,100618,24560,Yes,125178
+1993,Emp_993,IT,Male,Manager,Bachelors,33,0,20976,No,20976
+1994,Emp_994,IT,Female,Engineer,Masters,56,40874,6860,Yes,47734
+1995,Emp_995,Marketing,Male,Analyst,Bachelors,26,82537,11158,No,93695
+1996,Emp_996,Operations,Male,Manager,Bachelors,38,93914,10806,No,104720
+1997,Emp_997,Marketing,Female,Executive,Bachelors,53,21597,25738,No,47335
+1998,Emp_998,HR,Female,Engineer,Masters,31,31600,22106,No,53706
+1999,Emp_999,HR,Female,Manager,High School,38,23747,28963,No,52710
+2000,Emp_1000,Marketing,Female,Consultant,Bachelors,26,99415,14474,No,113889
+2001,Emp_1001,Operations,Male,Executive,Masters,30,98553,21997,No,120550
+2002,Emp_1002,Marketing,Male,Manager,Masters,54,44815,24715,No,69530
+2003,Emp_1003,Operations,Male,Executive,PhD,57,104500,10790,No,115290
+2004,Emp_1004,Operations,Female,Executive,Masters,57,114348,24500,Yes,138848
+2005,Emp_1005,Sales,Male,Analyst,High School,39,44714,15170,No,59884
+2006,Emp_1006,Operations,Female,Executive,Bachelors,30,38890,14004,No,52894
+2007,Emp_1007,IT,Male,Analyst,Masters,50,81509,14978,No,96487
+2008,Emp_1008,Operations,Female,Engineer,High School,35,81824,21714,No,103538
+2009,Emp_1009,,Female,Analyst,Masters,46,24725,23596,No,48321
+2010,Emp_1010,Operations,Male,Consultant,Masters,36,63205,26877,No,90082
+2011,Emp_1011,HR,,Manager,Masters,27,40684,12232,Yes,52916
+2012,Emp_1012,IT,,Engineer,Masters,50,111861,17674,No,129535
+2013,Emp_1013,IT,Male,Engineer,Masters,36,77911,26998,No,104909
+2014,Emp_1014,Marketing,Female,Consultant,High School,50,118078,27297,Yes,145375
+2015,Emp_1015,Sales,Female,Analyst,Bachelors,25,33092,21052,No,54144
+2016,Emp_1016,Operations,Female,Manager,Bachelors,39,115918,20774,No,136692
+2017,Emp_1017,Finance,Male,Analyst,Bachelors,37,59770,10913,No,70683
+2018,Emp_1018,Sales,Male,Executive,Bachelors,32,45457,19102,No,64559
+2019,Emp_1019,,Female,Analyst,High School,35,91667,20389,No,112056
+2020,Emp_1020,IT,Male,Engineer,PhD,24,110751,15567,No,126318
+2021,Emp_1021,Sales,Female,Manager,PhD,59,82894,10611,Yes,93505
+2022,Emp_1022,Operations,Female,Analyst,High School,39,81305,14432,No,95737
+2023,Emp_1023,Operations,Female,Manager,High School,41,32612,5319,Yes,37931
+2024,Emp_1024,HR,Female,Manager,Masters,46,98627,29469,No,128096
+2025,Emp_1025,Operations,Female,Executive,Masters,59,57089,17686,No,74775
+2026,Emp_1026,Operations,Male,Executive,Masters,34,115295,25584,No,140879
+2027,Emp_1027,IT,Female,Engineer,Bachelors,25,72137,9791,No,81928
+2028,Emp_1028,Operations,Male,Consultant,Masters,35,20559,5329,No,25888
+2029,Emp_1029,HR,Male,Manager,PhD,54,86249,13851,No,100100
+2030,Emp_1030,Finance,Female,Consultant,Bachelors,49,57361,16310,,73671
+2031,Emp_1031,IT,Female,Engineer,Masters,58,100720,28126,No,128846
+2032,Emp_1032,Finance,Male,Manager,Bachelors,29,35261,26300,No,61561
+2033,Emp_1033,IT,Male,Manager,PhD,55,40372,15164,Yes,55536
+2034,Emp_1034,Marketing,Male,Consultant,Masters,26,75355,23177,No,98532
+2035,Emp_1035,Sales,Female,Analyst,PhD,26,117676,27841,No,145517
+2036,Emp_1036,Marketing,Male,Executive,PhD,52,118560,29509,Yes,148069
+2037,Emp_1037,Operations,Female,Analyst,PhD,30,77920,10703,No,88623
+2038,Emp_1038,Finance,Female,Consultant,Masters,53,-15000,15649,No,649
+2039,Emp_1039,Operations,Female,Executive,High School,54,20037,27554,No,47591
+2040,Emp_1040,Markting,Male,Analyst,Masters,24,63032,28028,No,91060
+2041,Emp_1041,IT,Female,Executive,PhD,51,98233,28804,No,127037
+2042,Emp_1042,Sales,Female,Manager,Masters,33,61420,17672,No,79092
+2043,Emp_1043,HR,Female,Analyst,PhD,50,117243,9155,No,126398
+2044,Emp_1044,Sales,Female,Executive,High School,24,111552,29795,Yes,141347
+2045,Emp_1045,HR,Female,Executive,Bachelors,47,54600,7611,No,62211
+2046,Emp_1046,Sales,Male,Executive,High School,51,68285,27075,No,95360
+2047,Emp_1047,HR,Female,Analyst,High School,30,82008,23977,No,105985
+2048,Emp_1048,Finance,Female,Engineer,Bachelors,47,109520,21479,No,130999
+2049,Emp_1049,Operations,Male,Analyst,Masters,23,25167,14180,No,39347
+2050,Emp_1050,Operations,Female,Consultant,Bachelors,24,20432,14304,Yes,34736
+2051,Emp_1051,Marketing,Male,Analyst,Masters,25,89687,27425,No,117112
+2052,Emp_1052,Operations,Female,Executive,Masters,46,91947,26447,Yes,118394
+2053,Emp_1053,IT,Male,Manager,PhD,34,116324,19610,Yes,135934
+2054,Emp_1054,Sales,Male,Analyst,PhD,56,70903,13437,Yes,84340
+2055,Emp_1055,Marketing,Female,Analyst,Bachelors,44,112159,15350,No,127509
+2056,Emp_1056,IT,Female,Executive,High School,30,74149,17521,No,91670
+2057,Emp_1057,IT,Female,Manager,Bachelors,23,107640,24733,No,132373
+2058,Emp_1058,HR,Male,Manager,Masters,52,76768,29028,No,105796
+2059,Emp_1059,Operations,Male,Consultant,PhD,23,80184,11560,Yes,91744
+2060,Emp_1060,Finance,,Analyst,Bachelors,53,85792,10247,No,96039
+2061,Emp_1061,Finance,Female,Manager,Bachelors,39,53439,26740,No,80179
+2062,Emp_1062,Marketing,Male,Manager,PhD,34,53257,9077,No,62334
+2063,Emp_1063,Finance,Male,Engineer,PhD,26,64674,26282,No,90956
+2064,Emp_1064,Sales,Female,Engineer,PhD,31,71248,15858,Yes,87106
+2065,Emp_1065,Finance,Male,Manager,Masters,46,103602,16391,No,119993
+2066,Emp_1066,Marketing,Male,Consultant,PhD,55,65371,15946,No,81317
+2067,Emp_1067,Finance,Female,Manager,High School,58,118282,20186,,138468
+2068,Emp_1068,Sales,Male,Executive,Bachelors,51,87996,6417,No,94413
+2069,Emp_1069,HR,Female,Analyst,PhD,28,57297,21494,No,78791
+2070,Emp_1070,,Female,Consultant,PhD,27,74273,29665,No,103938
+2071,Emp_1071,HR,Female,Executive,Masters,24,81256,13954,No,95210
+2072,Emp_1072,HR,Female,Consultant,Masters,34,54743,18591,Yes,73334
+2073,Emp_1073,,Female,Executive,Bachelors,24,88752,12391,No,101143
+2074,Emp_1074,IT,Male,Analyst,High School,47,99803,16364,No,116167
+2075,Emp_1075,Operations,Male,Analyst,Bachelors,45,95117,15371,No,110488
+2076,Emp_1076,IT,Female,Engineer,PhD,27,90051,26516,No,116567
+2077,Emp_1077,Operations,Female,Executive,High School,33,,7504,No,
+2078,Emp_1078,HR,Male,Engineer,High School,57,95312,29673,No,124985
+2079,Emp_1079,Marketing,Female,Executive,High School,23,107483,10239,No,117722
+2080,Emp_1080,Operations,Female,Engineer,High School,32,22963,21676,Yes,44639
+2081,Emp_1081,Sales,Female,Analyst,Bachelors,55,92322,23118,Yes,115440
+2082,Emp_1082,Sales,Male,Consultant,Masters,47,33866,10120,No,43986
+2083,Emp_1083,Finance,Male,Engineer,Masters,39,52305,11393,No,63698
+2084,Emp_1084,Operations,Female,Executive,PhD,42,82403,7196,No,89599
+2085,Emp_1085,Marketing,Female,Executive,Masters,57,102896,8466,No,111362
+2086,Emp_1086,IT,Male,Analyst,Masters,43,52813,6906,No,59719
+2087,Emp_1087,HR,Male,Executive,Masters,51,86729,23105,No,109834
+2088,Emp_1088,Finance,Female,Manager,Masters,51,80686,16883,No,97569
+2089,Emp_1089,Sales,Female,Consultant,PhD,29,24512,20437,No,44949
+2090,Emp_1090,IT,Male,Engineer,Bachelors,55,42666,19497,No,62163
+2091,Emp_1091,IT,Male,Consultant,High School,30,36630,6816,No,43446
+2092,Emp_1092,HR,Male,Analyst,Masters,41,94519,29828,No,124347
+2093,Emp_1093,Operations,Female,Engineer,Bachelors,46,20636,25611,No,46247
+2094,Emp_1094,Sales,Male,Engineer,Masters,40,23775,15713,Yes,39488
+2095,Emp_1095,Marketing,Female,Manager,Masters,26,87957,27159,No,115116
+2096,Emp_1096,IT,Male,Analyst,High School,32,84591,8849,,93440
+2097,Emp_1097,HR,Male,Executive,High School,36,98561,26612,No,125173
+2098,Emp_1098,Marketing,Male,Manager,High School,29,94816,11849,No,106665
+2099,Emp_1099,Operations,Male,Manager,Masters,40,31351,6058,No,37409
+2100,Emp_1100,Sales,Female,Consultant,Masters,44,75184,16730,No,91914
+2101,Emp_1101,Operations,Female,Consultant,Masters,48,115707,23706,No,139413
+2102,Emp_1102,IT,Male,Consultant,High School,53,89180,29762,No,118942
+2103,Emp_1103,Marketing,Female,Manager,PhD,47,101678,22332,No,124010
+2104,Emp_1104,Marketing,Male,Executive,Bachelors,48,93309,29563,No,122872
+2105,Emp_1105,Marketing,Male,Engineer,PhD,40,114002,9359,Yes,123361
+2106,Emp_1106,IT,Male,Consultant,Masters,50,30778,17809,No,48587
+2107,Emp_1107,IT,Male,Executive,Masters,54,32501,10660,No,43161
+2108,Emp_1108,Operations,Female,Analyst,PhD,40,22108,12254,Yes,34362
+2109,Emp_1109,Finance,Male,Consultant,Masters,58,114905,17822,No,132727
+2110,Emp_1110,Operations,Male,Engineer,Bachelors,40,56382,29785,No,86167
+2111,Emp_1111,Sales,Female,Analyst,Masters,54,111354,7093,No,118447
+2112,Emp_1112,HR,Male,Analyst,Bachelors,37,95787,16730,No,112517
+2113,Emp_1113,Marketing,Male,Engineer,PhD,44,43341,22947,No,66288
+2114,Emp_1114,Finance,Male,Consultant,PhD,28,97214,13217,No,110431
+2115,Emp_1115,HR,Female,Manager,Masters,47,34367,21558,No,55925
+2116,Emp_1116,Finance,Male,Engineer,Bachelors,53,115208,22718,Yes,137926
+2117,Emp_1117,Operations,Female,Engineer,Masters,33,89868,21705,No,111573
+2118,Emp_1118,IT,Male,Engineer,High School,29,32002,27082,No,59084
+2119,Emp_1119,Marketing,Male,Analyst,High School,26,105820,17342,Yes,123162
+2120,Emp_1120,Operations,Female,Executive,High School,49,79949,17239,Yes,97188
+2121,Emp_1121,HR,Male,Manager,High School,26,35700,18854,No,54554
+2122,Emp_1122,HR,Male,Consultant,Masters,47,99305,18897,No,118202
+2123,Emp_1123,HR,Female,Consultant,High School,26,82543,16419,Yes,98962
+2124,Emp_1124,HR,Female,Executive,Bachelors,43,49318,15064,No,64382
+2125,Emp_1125,,Female,Engineer,PhD,36,109859,20003,No,129862
+2126,Emp_1126,Finance,Female,Manager,PhD,34,47610,26988,Yes,74598
+2127,Emp_1127,Operations,Female,Consultant,High School,49,92499,28126,No,120625
+2128,Emp_1128,Marketing,Male,Consultant,High School,54,93374,15259,No,108633
+2129,Emp_1129,IT,Female,Engineer,High School,44,85226,28820,No,114046
+2130,Emp_1130,IT,Male,Executive,Masters,54,65167,29908,No,95075
+2131,Emp_1131,Operations,Male,Manager,PhD,39,97779,10674,Yes,108453
+2132,Emp_1132,Operations,Male,Executive,High School,51,47939,10002,No,57941
+2133,Emp_1133,IT,Female,Executive,Bachelors,47,81365,5910,Yes,87275
+2134,Emp_1134,IT,Female,Manager,High School,37,87381,5949,No,93330
+2135,Emp_1135,Finance,Male,Manager,PhD,34,66710,26809,No,93519
+2136,Emp_1136,Sales,Female,Consultant,High School,54,36766,23898,No,60664
+2137,Emp_1137,Marketing,Female,Consultant,PhD,47,32780,16523,No,49303
+2138,Emp_1138,HR,Female,Manager,High School,22,68458,29085,No,97543
+2139,Emp_1139,Sales,Female,Analyst,Bachelors,59,76221,16221,No,92442
+2140,Emp_1140,Operations,Male,Consultant,High School,23,21509,21484,No,42993
+2141,Emp_1141,IT,Male,Analyst,Bachelors,27,109493,9646,No,119139
+2142,Emp_1142,Sales,Female,Manager,Bachelors,59,54346,11945,No,66291
+2143,Emp_1143,Marketing,Male,Consultant,High School,45,102799,7400,No,110199
+2144,Emp_1144,Operations,Female,Executive,Bachelors,39,66874,16563,No,83437
+2145,Emp_1145,HR,Female,Manager,Masters,48,46148,27185,No,73333
+2146,Emp_1146,,Male,Engineer,High School,29,51533,23727,,75260
+2147,Emp_1147,Marketing,Male,Analyst,High School,49,98467,5352,No,103819
+2148,Emp_1148,Marketing,Male,Manager,Bachelors,31,21359,24339,No,45698
+2149,Emp_1149,IT,Female,Manager,Bachelors,38,110068,20489,No,130557
+2150,Emp_1150,HR,Male,Consultant,High School,50,80313,6018,No,86331
+2151,Emp_1151,Operations,Female,Consultant,Masters,27,40344,22563,No,62907
+2152,Emp_1152,Sales,Male,Consultant,Bachelors,35,89778,10193,No,99971
+2153,Emp_1153,,Male,Engineer,Bachelors,43,40601,20701,No,61302
+2154,Emp_1154,Finance,Female,Consultant,PhD,27,39116,8536,Yes,47652
+2155,Emp_1155,Finance,Female,Manager,Masters,47,76985,20449,Yes,97434
+2156,Emp_1156,Marketing,Female,Consultant,Masters,33,50782,16842,No,67624
+2157,Emp_1157,IT,Female,Executive,High School,56,69819,23886,No,93705
+2158,Emp_1158,Finance,Female,Consultant,Masters,35,104416,8819,No,113235
+2159,Emp_1159,HR,Female,Engineer,High School,43,89035,28239,Yes,117274
+2160,Emp_1160,,Female,Executive,PhD,44,117123,22363,No,139486
+2161,Emp_1161,Operations,Female,Manager,Masters,28,64458,5976,Yes,70434
+2162,Emp_1162,Marketing,Male,Manager,Bachelors,46,111556,23664,No,135220
+2163,Emp_1163,Sales,Female,Analyst,PhD,34,28080,10897,No,38977
+2164,Emp_1164,Marketing,Female,Executive,High School,42,108743,20957,Yes,129700
+2165,Emp_1165,Sales,Male,Analyst,PhD,31,53957,20359,No,74316
+2166,Emp_1166,Marketing,Female,Executive,High School,30,33908,18240,No,52148
+2167,Emp_1167,Marketing,Male,Executive,PhD,36,116188,5107,No,121295
+2168,Emp_1168,Marketing,Male,Engineer,High School,23,115880,20524,No,136404
+2169,Emp_1169,Sales,Female,Analyst,Masters,46,110570,6626,No,117196
+2170,Emp_1170,,Male,Engineer,Bachelors,34,111324,11229,No,122553
+2171,Emp_1171,Marketing,Female,Executive,High School,55,98287,11877,No,110164
+2172,Emp_1172,Finance,Male,Manager,PhD,55,67482,5874,No,73356
+2173,Emp_1173,IT,Male,Executive,High School,56,119329,10543,No,129872
+2174,Emp_1174,IT,Male,Engineer,High School,59,118375,8809,,127184
+2175,Emp_1175,IT,Female,Analyst,High School,24,,15603,No,
+2176,Emp_1176,Sales,Female,Analyst,PhD,27,94921,7107,No,102028
+2177,Emp_1177,Sales,Male,Engineer,Bachelors,40,103768,16745,No,120513
+2178,Emp_1178,Finance,Male,Analyst,Masters,24,35831,14465,No,50296
+2179,Emp_1179,IT,Female,Consultant,Bachelors,39,40125,5559,No,45684
+2180,Emp_1180,IT,Female,Manager,High School,30,82451,13308,No,95759
+2181,Emp_1181,Marketing,Male,Manager,PhD,33,65708,26353,No,92061
+2182,Emp_1182,Slaes,Male,Manager,Bachelors,26,37682,20250,No,57932
+2183,Emp_1183,IT,Female,Analyst,High School,24,102824,18255,No,121079
+2184,Emp_1184,Operations,Female,Analyst,Masters,32,55794,8046,No,63840
+2185,Emp_1185,Finance,Female,Executive,Masters,51,79372,18856,Yes,98228
+2186,Emp_1186,Operations,Female,Executive,Masters,25,59477,21427,No,80904
+2187,Emp_1187,Operations,Female,Manager,High School,26,73863,5508,No,79371
+2188,Emp_1188,Finance,Male,Consultant,PhD,22,109941,11107,No,121048
+2189,Emp_1189,Operations,Female,Executive,Bachelors,48,58737,18476,No,77213
+2190,Emp_1190,IT,Male,Executive,Masters,49,22620,8439,Yes,31059
+2191,Emp_1191,Sales,Female,Analyst,High School,50,,25312,No,
+2192,Emp_1192,Finance,Male,Consultant,High School,39,60138,26795,No,86933
+2193,Emp_1193,Marketing,Female,Manager,Bachelors,33,99390,18136,No,117526
+2194,Emp_1194,Operations,Female,Executive,Masters,34,73024,19167,No,92191
+2195,Emp_1195,Finance,Male,Consultant,High School,23,29677,22300,Yes,51977
+2196,Emp_1196,HR,Male,Consultant,Bachelors,58,64111,22182,Yes,86293
+2197,Emp_1197,HR,Female,Manager,PhD,37,44074,9971,No,54045
+2198,Emp_1198,Sales,Female,Consultant,PhD,45,37824,23144,No,60968
+2199,Emp_1199,IT,Female,Consultant,PhD,56,20765,24659,No,45424
+2200,Emp_1200,Sales,Female,Consultant,Masters,43,65439,20883,No,86322
+2201,Emp_1201,Sales,Female,Executive,Bachelors,57,117151,5818,No,122969
+2202,Emp_1202,Sales,Male,Manager,Bachelors,32,68926,15360,No,84286
+2203,Emp_1203,Sales,Male,Consultant,High School,50,56860,26424,Yes,83284
+2204,Emp_1204,Marketing,Female,Consultant,High School,56,32975,16927,No,49902
+2205,Emp_1205,Marketing,Male,Executive,High School,36,94877,21023,Yes,115900
+2206,Emp_1206,Finance,Male,Manager,Bachelors,52,113677,8065,No,121742
+2207,Emp_1207,HR,Male,Analyst,High School,37,97870,8259,No,106129
+2208,Emp_1208,Sales,Female,Executive,Bachelors,31,101371,22290,Yes,123661
+2209,Emp_1209,Finance,Male,Manager,Bachelors,53,46548,17300,Yes,63848
+2210,Emp_1210,HR,Female,Consultant,PhD,23,110575,5602,No,116177
+2211,Emp_1211,Operations,Male,Manager,High School,45,118066,9295,No,127361
+2212,Emp_1212,IT,Female,Manager,PhD,44,58736,14983,No,73719
+2213,Emp_1213,Marketing,Male,Manager,Masters,23,81562,8527,Yes,90089
+2214,Emp_1214,Operations,Female,Analyst,Masters,59,60409,25927,Yes,86336
+2215,Emp_1215,HR,Female,Manager,Masters,52,104101,6811,Yes,110912
+2216,Emp_1216,Operations,Male,Analyst,Bachelors,47,29834,17103,No,46937
+2217,Emp_1217,IT,Female,Consultant,Bachelors,50,20840,14032,No,34872
+2218,Emp_1218,HR,Female,Analyst,Bachelors,24,99409,17877,No,117286
+2219,Emp_1219,Operations,Female,Consultant,High School,35,51568,12963,No,64531
+2220,Emp_1220,Marketing,Female,Consultant,PhD,46,30846,26633,No,57479
+2221,Emp_1221,Marketing,Female,Analyst,Bachelors,22,25899,20224,No,46123
+2222,Emp_1222,Finance,Female,Executive,PhD,24,106038,25999,No,132037
+2223,Emp_1223,Operations,Female,Engineer,PhD,47,86101,13916,No,100017
+2224,Emp_1224,Sales,Female,Manager,PhD,39,58773,11766,No,70539
+2225,Emp_1225,Operations,Male,Engineer,High School,30,94723,22186,No,116909
+2226,Emp_1226,HR,Male,Manager,High School,59,92762,23966,No,116728
+2227,Emp_1227,HR,Female,Manager,Masters,44,24311,27829,No,52140
+2228,Emp_1228,Operations,Female,Consultant,Masters,42,76888,25221,No,102109
+2229,Emp_1229,IT,Male,Manager,PhD,22,61616,6665,No,68281
+2230,Emp_1230,Marketing,,Manager,Masters,42,72134,20932,Yes,93066
+2231,Emp_1231,HR,Male,Analyst,PhD,48,111225,11975,No,123200
+2232,Emp_1232,Marketing,Female,Engineer,High School,27,26083,7552,Yes,33635
+2233,Emp_1233,HR,Male,Analyst,High School,57,32598,28859,No,61457
+2234,Emp_1234,Finance,Female,Manager,High School,49,102476,18219,No,120695
+2235,Emp_1235,Sales,Female,Consultant,Bachelors,38,112416,19274,No,131690
+2236,Emp_1236,HR,Male,Analyst,PhD,24,22580,17612,Yes,40192
+2237,Emp_1237,Marketing,Female,Analyst,High School,33,77395,7808,Yes,85203
+2238,Emp_1238,Finance,Female,Executive,PhD,33,62321,16090,No,78411
+2239,Emp_1239,HR,Female,Manager,Masters,23,29386,27017,No,56403
+2240,Emp_1240,IT,Female,Consultant,Masters,43,73171,17260,No,90431
+2241,Emp_1241,Sales,Male,Analyst,High School,44,39522,20295,No,59817
+2242,Emp_1242,HR,Male,Analyst,PhD,51,85532,19837,No,105369
+2243,Emp_1243,Finance,Female,Consultant,High School,26,111760,27480,No,139240
+2244,Emp_1244,IT,Female,Manager,Masters,30,34635,19669,No,54304
+2245,Emp_1245,Operations,Male,Executive,High School,42,20671,15523,No,36194
+2246,Emp_1246,Finance,Female,Analyst,PhD,32,53545,17762,No,71307
+2247,Emp_1247,Finance,Male,Executive,Masters,26,74079,18769,No,92848
+2248,Emp_1248,IT,Female,Engineer,Bachelors,56,46855,18731,Yes,65586
+2249,Emp_1249,Finance,Female,Manager,Masters,48,55790,16877,No,72667
+2250,Emp_1250,IT,Male,Engineer,Bachelors,23,71012,7456,Yes,78468
+2251,Emp_1251,HR,Male,Engineer,High School,45,34260,10423,No,44683
+2252,Emp_1252,IT,Male,Engineer,High School,52,85139,19246,No,104385
+2253,Emp_1253,IT,Male,Manager,PhD,54,21074,17846,No,38920
+2254,Emp_1254,Sales,Female,Manager,Bachelors,51,62676,9317,No,71993
+2255,Emp_1255,IT,Male,Consultant,High School,58,29475,22940,Yes,52415
+2256,Emp_1256,IT,Female,Executive,Bachelors,49,98414,23589,No,122003
+2257,Emp_1257,Operations,Male,Executive,High School,52,35120,17635,No,52755
+2258,Emp_1258,HR,Male,Consultant,Masters,32,43147,18470,Yes,61617
+2259,Emp_1259,Sales,Female,Consultant,High School,44,21986,18176,No,40162
+2260,Emp_1260,Operations,Male,Engineer,PhD,23,52430,25339,No,77769
+2261,Emp_1261,Marketing,Male,Consultant,Masters,48,75479,14113,No,89592
+2262,Emp_1262,HR,Male,Analyst,PhD,56,102966,18546,No,121512
+2263,Emp_1263,HR,Male,Executive,Masters,23,22176,11805,No,33981
+2264,Emp_1264,Marketing,Female,Consultant,Bachelors,58,104258,21788,No,126046
+2265,Emp_1265,IT,FEMALE,Analyst,PhD,42,104153,23004,No,127157
+2266,Emp_1266,Operations,Male,Analyst,High School,26,81918,24336,No,106254
+2267,Emp_1267,Finance,Male,Analyst,Bachelors,42,47115,13080,No,60195
+2268,Emp_1268,Sales,Male,Analyst,High School,50,97442,8118,No,105560
+2269,Emp_1269,Finance,Female,Engineer,Masters,41,60002,28764,Yes,88766
+2270,Emp_1270,Marketing,Female,Analyst,Masters,59,77124,11630,Yes,88754
+2271,Emp_1271,HR,Female,Engineer,High School,41,26610,5565,No,32175
+2272,Emp_1272,HR,Female,Engineer,High School,46,69752,20701,No,90453
+2273,Emp_1273,Sales,,Analyst,Bachelors,23,98947,19859,No,118806
+2274,Emp_1274,HR,Male,Executive,High School,53,94716,26183,No,120899
+2275,Emp_1275,HR,Male,Analyst,PhD,47,67993,12670,No,80663
+2276,Emp_1276,Sales,Female,Analyst,PhD,27,30073,24252,,54325
+2277,Emp_1277,Operations,Male,Analyst,High School,24,57251,14476,No,71727
+2278,Emp_1278,Operations,Female,Executive,PhD,54,116496,13776,No,130272
+2279,Emp_1279,Sales,Female,Manager,High School,22,91437,20021,No,111458
+2280,Emp_1280,Marketing,Male,Manager,Bachelors,26,58897,9327,No,68224
+2281,Emp_1281,HR,Male,Engineer,PhD,34,70906,27797,No,98703
+2282,Emp_1282,HR,Male,Engineer,PhD,40,71616,20275,No,91891
+2283,Emp_1283,Marketing,,Executive,High School,33,24482,12614,Yes,37096
+2284,Emp_1284,Operations,Female,Consultant,PhD,46,110964,6245,No,117209
+2285,Emp_1285,IT,Male,Manager,Masters,56,92936,13243,No,106179
+2286,Emp_1286,IT,Male,Engineer,Bachelors,33,59574,15355,No,74929
+2287,Emp_1287,IT,Female,Manager,Bachelors,51,63284,5537,No,68821
+2288,Emp_1288,Operations,Male,Executive,PhD,26,92932,20924,Yes,113856
+2289,Emp_1289,Operations,Female,Executive,PhD,55,27338,21236,Yes,48574
+2290,Emp_1290,Marketing,Female,Consultant,Masters,43,62718,21924,No,84642
+2291,Emp_1291,HR,Male,Consultant,Masters,34,32500,22198,No,54698
+2292,Emp_1292,Marketing,Male,Executive,PhD,24,31545,6415,No,37960
+2293,Emp_1293,Marketing,Male,Engineer,PhD,41,81480,16030,No,97510
+2294,Emp_1294,Operations,Male,Manager,Masters,52,25241,6652,No,31893
+2295,Emp_1295,IT,Female,Analyst,High School,26,109314,15857,No,125171
+2296,Emp_1296,Finance,Female,Consultant,Masters,45,42821,25446,No,68267
+2297,Emp_1297,HR,Female,Analyst,High School,54,24695,23740,No,48435
+2298,Emp_1298,Operations,Male,Engineer,Bachelors,29,97066,8810,No,105876
+2299,Emp_1299,IT,Female,Consultant,Bachelors,45,34318,21569,Yes,55887
+2300,Emp_1300,Finance,Male,Analyst,Masters,41,70934,6551,No,77485
+2301,Emp_1301,Finance,Male,Engineer,High School,37,42331,18584,Yes,60915
+2302,Emp_1302,Operations,Male,Manager,Masters,33,72672,28397,No,101069
+2303,Emp_1303,Sales,Male,Engineer,Masters,34,111891,5761,No,117652
+2304,Emp_1304,HR,Male,Consultant,High School,46,96860,17511,Yes,114371
+2305,Emp_1305,Finance,Male,Executive,Masters,53,113685,14471,No,128156
+2306,Emp_1306,Operations,Female,Manager,Bachelors,45,88754,17467,No,106221
+2307,Emp_1307,Operations,Male,Analyst,PhD,30,105677,11163,Yes,116840
+2308,Emp_1308,IT,Female,Consultant,PhD,44,22837,21065,Yes,43902
+2309,Emp_1309,Sales,Female,Executive,Masters,34,60077,29019,No,89096
+2310,Emp_1310,HR,Male,Engineer,High School,53,99915,16886,No,116801
+2311,Emp_1311,Marketing,Male,Executive,High School,36,24239,24665,No,48904
+2312,Emp_1312,IT,Male,Consultant,Bachelors,57,106348,22920,,129268
+2313,Emp_1313,Finance,Female,Consultant,High School,26,49669,11201,No,60870
+2314,Emp_1314,Finance,Male,Executive,High School,43,68624,24548,No,93172
+2315,Emp_1315,IT,Female,Engineer,Bachelors,37,95147,20580,No,115727
+2316,Emp_1316,Operations,Male,Executive,Masters,31,24150,24154,No,48304
+2317,Emp_1317,Finance,Male,Consultant,PhD,45,31109,12399,No,43508
+2318,Emp_1318,Sales,Female,Consultant,Bachelors,39,119750,25229,No,144979
+2319,Emp_1319,HR,Female,Analyst,Masters,39,46016,24819,Yes,70835
+2320,Emp_1320,Sales,Male,Analyst,Bachelors,28,31936,26094,,58030
+2321,Emp_1321,Finance,Female,Manager,Masters,25,31036,21945,No,52981
+2322,Emp_1322,Marketing,Female,Consultant,Bachelors,47,59236,26101,No,85337
+2323,Emp_1323,HR,Female,Analyst,Masters,26,34021,12623,No,46644
+2324,Emp_1324,HR,Female,Executive,Bachelors,37,56943,15327,No,72270
+2325,Emp_1325,IT,Female,Engineer,Masters,56,101007,12187,No,113194
+2326,Emp_1326,IT,Male,Executive,Bachelors,47,70016,7180,Yes,77196
+2327,Emp_1327,Marketing,Male,Engineer,PhD,39,43244,6960,No,50204
+2328,Emp_1328,Operations,Female,Analyst,PhD,50,83027,25263,No,108290
+2329,Emp_1329,HR,M,Manager,High School,44,58985,10153,Yes,69138
+2330,Emp_1330,Marketing,Male,Executive,Masters,35,21502,12035,No,33537
+2331,Emp_1331,IT,Female,Executive,Bachelors,36,73836,16471,No,90307
+2332,Emp_1332,IT,Male,Executive,Masters,54,119714,24654,Yes,144368
+2333,Emp_1333,HR,Female,Engineer,PhD,46,23770,26071,No,49841
+2334,Emp_1334,Sales,Female,Analyst,Masters,42,62865,5582,No,68447
+2335,Emp_1335,Finance,Male,Executive,Bachelors,38,73811,20514,No,94325
+2336,Emp_1336,IT,Female,Executive,Masters,44,24001,20531,No,44532
+2337,Emp_1337,Operations,Female,Manager,Bachelors,38,80848,21672,No,102520
+2338,Emp_1338,Operations,Female,Manager,PhD,35,72635,27048,No,99683
+2339,Emp_1339,IT,Female,Analyst,PhD,50,40946,12979,No,53925
+2340,Emp_1340,Sales,Female,Analyst,PhD,41,86134,25243,No,111377
+2341,Emp_1341,Sales,Male,Consultant,High School,51,115852,8060,Yes,123912
+2342,Emp_1342,Marketing,Male,Manager,PhD,40,111103,18731,No,129834
+2343,Emp_1343,Operations,Female,Consultant,Masters,34,112044,17294,Yes,129338
+2344,Emp_1344,Marketing,Female,Engineer,High School,39,63744,22567,No,86311
+2345,Emp_1345,Operations,Male,Consultant,PhD,44,59159,25719,Yes,84878
+2346,Emp_1346,Finance,Female,Executive,Masters,54,115812,19274,No,135086
+2347,Emp_1347,Finance,Male,Consultant,Masters,39,43671,22830,No,66501
+2348,Emp_1348,HR,Female,Analyst,Masters,30,36450,21348,No,57798
+2349,Emp_1349,Marketing,Female,Engineer,Bachelors,54,34908,28063,No,62971
+2350,Emp_1350,IT,Female,Executive,High School,53,77275,27597,No,104872
+2351,Emp_1351,Marketing,Female,Consultant,Masters,38,64358,6903,No,71261
+2352,Emp_1352,IT,Female,Engineer,Bachelors,40,69047,19551,No,88598
+2353,Emp_1353,Sales,Female,Engineer,PhD,48,55518,29278,No,84796
+2354,Emp_1354,Marketing,Female,Executive,Masters,27,77813,20141,Yes,97954
+2355,Emp_1355,Sales,Male,Consultant,Bachelors,56,116748,7377,No,124125
+2356,Emp_1356,Finance,Male,Engineer,Masters,58,26806,5847,No,32653
+2357,Emp_1357,Finance,Male,Engineer,High School,55,60891,28754,No,89645
+2358,Emp_1358,HR,Female,Manager,High School,41,103551,19380,No,122931
+2359,Emp_1359,Marketing,Female,Engineer,PhD,46,59220,27725,No,86945
+2360,Emp_1360,Sales,Female,Manager,Masters,25,37158,22623,No,59781
+2361,Emp_1361,Markting,Female,Consultant,Bachelors,31,100992,26984,No,127976
+2362,Emp_1362,Finance,Female,Consultant,PhD,31,47588,14524,No,62112
+2363,Emp_1363,Finance,Female,Consultant,Masters,45,82576,20231,No,102807
+2364,Emp_1364,IT,Female,Analyst,PhD,42,108027,16698,No,124725
+2365,Emp_1365,Sales,Male,Consultant,Bachelors,32,44188,15571,No,59759
+2366,Emp_1366,Sales,Female,Engineer,PhD,48,112615,26175,No,138790
+2367,Emp_1367,Marketing,Male,Executive,PhD,37,78830,17314,Yes,96144
+2368,Emp_1368,Marketing,Male,Manager,PhD,47,24019,16429,Yes,40448
+2369,Emp_1369,Operations,Female,Analyst,Masters,51,0,7365,No,7365
+2370,Emp_1370,Operations,Female,Consultant,Bachelors,37,53697,15604,Yes,69301
+2371,Emp_1371,HR,Male,Consultant,High School,28,104932,16366,No,121298
+2372,Emp_1372,Finance,Male,Executive,Masters,37,115428,10055,No,125483
+2373,Emp_1373,Marketing,Female,Executive,High School,56,27973,10622,No,38595
+2374,Emp_1374,Sales,Female,Analyst,High School,37,106649,21756,Yes,128405
+2375,Emp_1375,IT,Male,Manager,Masters,33,31136,12783,No,43919
+2376,Emp_1376,Sales,Female,Consultant,Masters,56,104739,6949,No,111688
+2377,Emp_1377,Finance,Female,Analyst,Bachelors,42,82502,21628,No,104130
+2378,Emp_1378,Operations,Female,Engineer,Bachelors,57,51285,15032,No,66317
+2379,Emp_1379,Sales,Male,Engineer,PhD,38,43039,29179,No,72218
+2380,Emp_1380,HR,Male,Analyst,High School,53,86720,27156,No,113876
+2381,Emp_1381,Finance,Male,Consultant,Bachelors,27,108263,16619,No,124882
+2382,Emp_1382,,Female,Analyst,PhD,45,79155,21508,No,100663
+2383,Emp_1383,IT,Female,Consultant,Bachelors,48,0,17824,No,17824
+2384,Emp_1384,Operations,Male,Executive,Masters,41,20916,15945,No,36861
+2385,Emp_1385,HR,Male,Analyst,Bachelors,46,79052,6919,No,85971
+2386,Emp_1386,,Male,Consultant,High School,23,89110,14827,Yes,103937
+2387,Emp_1387,IT,Female,Analyst,Bachelors,30,37790,14617,No,52407
+2388,Emp_1388,HR,Male,Analyst,High School,49,103161,14732,No,117893
+2389,Emp_1389,Operations,Male,Consultant,Masters,59,25206,5530,No,30736
+2390,Emp_1390,HR,Female,Consultant,High School,24,105053,12849,No,117902
+2391,Emp_1391,Finance,Female,Manager,Bachelors,41,69950,11929,No,81879
+2392,Emp_1392,Marketing,Female,Analyst,PhD,27,76361,9349,No,85710
+2393,Emp_1393,HR,Male,Engineer,Masters,54,81451,19456,No,100907
+2394,Emp_1394,HR,Female,Analyst,Bachelors,22,57696,16295,,73991
+2395,Emp_1395,Operations,Female,Analyst,Masters,58,101641,26140,No,127781
+2396,Emp_1396,Operations,Male,Consultant,Masters,27,88226,23185,No,111411
+2397,Emp_1397,IT,Female,Analyst,Bachelors,55,66728,10156,No,76884
+2398,Emp_1398,Operations,Male,Analyst,Bachelors,36,75401,29240,No,104641
+2399,Emp_1399,Sales,Male,Engineer,PhD,47,86226,26845,No,113071
+2400,Emp_1400,Finance,Female,Consultant,Masters,35,45103,14228,No,59331
+2401,Emp_1401,Finance,Female,Analyst,Masters,28,54263,26686,No,80949
+2402,Emp_1402,Marketing,Female,Executive,Bachelors,52,96621,16920,Yes,113541
+2403,Emp_1403,Marketing,Female,Manager,High School,45,70044,12432,No,82476
+2404,Emp_1404,Finance,Female,Engineer,Bachelors,52,77730,17203,No,94933
+2405,Emp_1405,Marketing,Female,Analyst,Masters,50,45825,11189,No,57014
+2406,Emp_1406,IT,Male,Executive,Bachelors,53,96256,6142,No,102398
+2407,Emp_1407,Operations,Male,Analyst,PhD,38,57271,28460,No,85731
+2408,Emp_1408,Finance,Female,Analyst,High School,35,97256,12614,No,109870
+2409,Emp_1409,Marketing,Male,Consultant,Bachelors,57,66732,19253,No,85985
+2410,Emp_1410,Finance,Female,Consultant,PhD,45,86433,26224,No,112657
+2411,Emp_1411,Sales,Male,Consultant,Masters,48,102630,23013,No,125643
+2412,Emp_1412,HR,Male,Executive,Bachelors,46,43572,26446,No,70018
+2413,Emp_1413,Operations,Male,Analyst,Masters,53,58546,22146,No,80692
+2414,Emp_1414,Finance,Female,Manager,PhD,39,35150,11905,Yes,47055
+2415,Emp_1415,HR,Male,Engineer,Masters,39,74165,9889,No,84054
+2416,Emp_1416,Marketing,Female,Consultant,PhD,58,83690,9839,No,93529
+2417,Emp_1417,HR,Male,Consultant,PhD,47,73664,8957,No,82621
+2418,Emp_1418,Operations,Male,Analyst,PhD,30,102335,5557,No,107892
+2419,Emp_1419,Finance,Male,Analyst,Bachelors,56,95199,9621,Yes,104820
+2420,Emp_1420,Sales,Male,Executive,Masters,29,56948,19932,No,76880
+2421,Emp_1421,,Male,Executive,Masters,41,57030,5839,No,62869
+2422,Emp_1422,Finance,Female,Consultant,High School,43,47007,29578,No,76585
+2423,Emp_1423,Operations,Female,Analyst,High School,40,111207,14243,No,125450
+2424,Emp_1424,Marketing,Male,Manager,High School,51,,14596,No,
+2425,Emp_1425,IT,Male,Engineer,High School,49,96772,29732,No,126504
+2426,Emp_1426,HR,Male,Analyst,Masters,56,42024,11998,No,54022
+2427,Emp_1427,Operations,Male,Analyst,PhD,32,59384,15129,Yes,74513
+2428,Emp_1428,IT,Female,Executive,PhD,52,102912,5510,No,108422
+2429,Emp_1429,Finance,Male,Engineer,Bachelors,57,38157,16596,Yes,54753
+2430,Emp_1430,Sales,Female,Consultant,PhD,51,105481,17974,No,123455
+2431,Emp_1431,Marketing,Male,Analyst,Masters,44,108553,6137,Yes,114690
+2432,Emp_1432,HR,Female,Consultant,Masters,40,21756,18700,No,40456
+2433,Emp_1433,Marketing,Male,Analyst,Masters,33,88112,26990,No,115102
+2434,Emp_1434,Finance,Male,Consultant,Bachelors,36,111003,9666,No,120669
+2435,Emp_1435,Marketing,Female,Engineer,High School,52,116741,13906,No,130647
+2436,Emp_1436,HR,,Executive,PhD,58,78051,26818,No,104869
+2437,Emp_1437,Finance,Male,Engineer,Masters,58,84595,15478,Yes,100073
+2438,Emp_1438,Marketing,Male,Manager,Masters,36,98210,27830,Yes,126040
+2439,Emp_1439,Sales,Female,Executive,High School,50,63094,7654,No,70748
+2440,Emp_1440,Operations,Male,Engineer,Masters,47,107889,5990,No,113879
+2441,Emp_1441,Finance,Male,Manager,PhD,23,115385,29204,No,144589
+2442,Emp_1442,Operations,Female,Analyst,Bachelors,41,24535,7160,Yes,31695
+2443,Emp_1443,Finance,Female,Analyst,Masters,36,76035,27124,Yes,103159
+2444,Emp_1444,Sales,Female,Consultant,PhD,25,67367,25841,No,93208
+2445,Emp_1445,Operations,Male,Executive,Masters,43,37118,20136,Yes,57254
+2446,Emp_1446,IT,Male,Analyst,High School,59,79812,15336,Yes,95148
+2447,Emp_1447,HR,Male,Executive,Masters,44,79884,19269,Yes,99153
+2448,Emp_1448,IT,Female,Analyst,Masters,47,86168,21206,,107374
+2449,Emp_1449,Marketing,Male,Consultant,Bachelors,32,33280,7063,No,40343
+2450,Emp_1450,Sales,Male,Engineer,High School,49,34746,15795,Yes,50541
+2451,Emp_1451,IT,Female,Consultant,High School,23,73251,23361,No,96612
+2452,Emp_1452,Finance,Female,Manager,Bachelors,29,104821,13567,No,118388
+2453,Emp_1453,Marketing,Female,Analyst,Masters,50,103583,13933,No,117516
+2454,Emp_1454,Marketing,Female,Manager,PhD,32,30207,24051,No,54258
+2455,Emp_1455,IT,Female,Manager,High School,58,91127,20619,Yes,111746
+2456,Emp_1456,IT,,Executive,High School,39,47757,9919,No,57676
+2457,Emp_1457,Sales,Female,Analyst,Masters,35,36226,16741,No,52967
+2458,Emp_1458,HR,Male,Manager,Masters,31,,29993,No,
+2459,Emp_1459,IT,Male,Engineer,High School,56,81407,29026,Yes,110433
+2460,Emp_1460,IT,Female,Manager,Masters,30,47206,13798,No,61004
+2461,Emp_1461,Operations,Female,Engineer,PhD,56,40256,21927,No,62183
+2462,Emp_1462,Finance,Female,Executive,High School,32,53822,19566,No,73388
+2463,Emp_1463,Operations,Male,Manager,PhD,33,61340,5883,No,67223
+2464,Emp_1464,Operations,Female,Consultant,PhD,24,72234,26182,No,98416
+2465,Emp_1465,Marketing,Female,Executive,Masters,35,,29424,No,
+2466,Emp_1466,HR,Female,Engineer,PhD,49,68671,14415,No,83086
+2467,Emp_1467,Finance,Female,Executive,Masters,32,95320,16085,No,111405
+2468,Emp_1468,Sales,Female,Manager,Bachelors,46,55157,20008,Yes,75165
+2469,Emp_1469,Sales,Male,Analyst,Masters,42,39937,27102,No,67039
+2470,Emp_1470,IT,Male,Analyst,PhD,31,74290,23452,No,97742
+2471,Emp_1471,IT,Male,Engineer,Bachelors,36,,28862,No,
+2472,Emp_1472,Sales,Female,Engineer,Masters,40,31219,13120,Yes,44339
+2473,Emp_1473,IT,Female,Analyst,PhD,43,29399,12820,No,42219
+2474,Emp_1474,HR,Female,Engineer,High School,42,118848,16901,No,135749
+2475,Emp_1475,Operations,Male,Executive,High School,53,47657,23170,No,70827
+2476,Emp_1476,IT,Female,Consultant,Masters,44,40047,21259,No,61306
+2477,Emp_1477,Marketing,Female,Consultant,Masters,34,96095,27099,Yes,123194
+2478,Emp_1478,IT,Female,Executive,High School,26,105693,14649,No,120342
+2479,Emp_1479,Finance,Male,Consultant,PhD,25,92154,13269,Yes,105423
+2480,Emp_1480,HRR,Female,Manager,PhD,49,64891,16805,No,81696
+2481,Emp_1481,Finance,Male,Executive,PhD,35,26780,22692,No,49472
+2482,Emp_1482,Finance,Female,Engineer,Masters,29,47050,15379,No,62429
+2483,Emp_1483,Marketing,Male,Executive,Bachelors,30,93551,13744,No,107295
+2484,Emp_1484,HR,Male,Analyst,Bachelors,56,88666,18285,Yes,106951
+2485,Emp_1485,HR,Male,Engineer,Bachelors,58,113619,13473,No,127092
+2486,Emp_1486,HR,Female,Analyst,Bachelors,42,102016,15679,No,117695
+2487,Emp_1487,HR,Female,Engineer,Bachelors,39,73010,19605,No,92615
+2488,Emp_1488,HR,Male,Consultant,Masters,54,58165,15985,Yes,74150
+2489,Emp_1489,Marketing,Male,Executive,Masters,29,31528,17391,No,48919
+2490,Emp_1490,IT,Female,Manager,Bachelors,38,69608,9861,Yes,79469
+2491,Emp_1491,Finance,Female,Engineer,Masters,52,25914,24160,No,50074
+2492,Emp_1492,HR,Male,Engineer,Masters,55,57136,6596,Yes,63732
+2493,Emp_1493,IT,Female,Analyst,Bachelors,27,31179,21863,,53042
+2494,Emp_1494,IT,Female,Consultant,PhD,43,106008,24696,Yes,130704
+2495,Emp_1495,Finance,Female,Analyst,Masters,35,32076,27540,No,59616
+2496,Emp_1496,Marketing,Female,Analyst,PhD,24,44783,15155,No,59938
+2497,Emp_1497,Sales,Male,Consultant,Masters,33,66716,12919,No,79635
+2498,Emp_1498,Sales,Female,Manager,Masters,57,70298,28128,No,98426
+2499,Emp_1499,IT,Female,Analyst,Bachelors,33,,15334,No,
+2500,Emp_1500,Operations,Male,Analyst,Masters,23,99360,25282,No,124642
+2501,Emp_1501,Operations,Male,Engineer,High School,23,89835,19628,No,109463
+2502,Emp_1502,Finance,Female,Consultant,High School,36,28118,7072,Yes,35190
+2503,Emp_1503,Sales,Female,Executive,Bachelors,44,,14487,No,
+2504,Emp_1504,IT,Female,Manager,PhD,50,76911,10624,No,87535
+2505,Emp_1505,Marketing,Female,Manager,PhD,38,93489,5938,Yes,99427
+2506,Emp_1506,Sales,Male,Consultant,PhD,53,35185,13176,Yes,48361
+2507,Emp_1507,IT,Male,Engineer,High School,28,61792,5761,No,67553
+2508,Emp_1508,IT,Male,Engineer,PhD,51,100210,28638,No,128848
+2509,Emp_1509,HR,Female,Consultant,PhD,49,70613,17941,No,88554
+2510,Emp_1510,Marketing,Female,Engineer,Bachelors,35,53927,6669,No,60596
+2511,Emp_1511,HR,Female,Manager,PhD,51,20386,12128,No,32514
+2512,Emp_1512,Finance,Female,Manager,High School,38,112153,25246,No,137399
+2513,Emp_1513,HR,Male,Executive,High School,53,92728,24069,Yes,116797
+2514,Emp_1514,HR,Male,Consultant,High School,27,96281,17091,No,113372
+2515,Emp_1515,Sales,Female,Analyst,Bachelors,45,50020,28018,No,78038
+2516,Emp_1516,Operations,Male,Analyst,Bachelors,27,62678,23315,No,85993
+2517,Emp_1517,IT,Female,Executive,Masters,48,106695,12308,No,119003
+2518,Emp_1518,Marketing,Female,Executive,PhD,39,81394,25323,No,106717
+2519,Emp_1519,HR,Male,Engineer,Bachelors,45,88945,6126,Yes,95071
+2520,Emp_1520,Marketing,Female,Executive,High School,58,76414,11021,No,87435
+2521,Emp_1521,Operations,Female,Executive,High School,45,74816,11437,No,86253
+2522,Emp_1522,Operations,Male,Analyst,Bachelors,59,75918,12039,No,87957
+2523,Emp_1523,HR,Female,Engineer,Bachelors,55,111281,26757,No,138038
+2524,Emp_1524,Finance,Female,Executive,Bachelors,36,82694,22587,Yes,105281
+2525,Emp_1525,HR,Male,Executive,Masters,32,49455,9135,No,58590
+2526,Emp_1526,Sales,,Engineer,High School,43,58735,20111,No,78846
+2527,Emp_1527,IT,Male,Consultant,Masters,45,114702,16964,No,131666
+2528,Emp_1528,Finance,Female,Engineer,Masters,22,,13711,No,
+2529,Emp_1529,HR,Male,Analyst,PhD,39,32109,12904,No,45013
+2530,Emp_1530,Marketing,Male,Consultant,High School,33,65802,7283,No,73085
+2531,Emp_1531,Finance,Male,Manager,High School,49,88020,25942,No,113962
+2532,Emp_1532,Finance,Female,Engineer,Bachelors,28,54622,26731,No,81353
+2533,Emp_1533,HR,Male,Analyst,Bachelors,44,22597,29251,No,51848
+2534,Emp_1534,Finance,Male,Consultant,PhD,42,60597,27328,No,87925
+2535,Emp_1535,Marketing,Male,Engineer,Masters,55,60954,7477,No,68431
+2536,Emp_1536,Operations,Male,Executive,Bachelors,32,89519,8093,No,97612
+2537,Emp_1537,Finance,Male,Engineer,Bachelors,43,76115,29918,No,106033
+2538,Emp_1538,Operations,Female,Manager,High School,56,63151,12207,No,75358
+2539,Emp_1539,Marketing,Female,Engineer,High School,50,37040,14394,No,51434
+2540,Emp_1540,HR,Female,Consultant,Bachelors,49,64772,19841,No,84613
+2541,Emp_1541,IT,Female,Consultant,High School,39,116090,11227,Yes,127317
+2542,Emp_1542,Finance,Female,Engineer,PhD,35,83832,18280,No,102112
+2543,Emp_1543,IT,Female,Consultant,Bachelors,39,47916,8535,No,56451
+2544,Emp_1544,Marketing,Female,Executive,High School,49,64871,28388,,93259
+2545,Emp_1545,Finance,Male,Engineer,PhD,45,46372,15582,No,61954
+2546,Emp_1546,Operations,Female,Executive,High School,29,81707,7913,No,89620
+2547,Emp_1547,Sales,Male,Executive,High School,29,59080,7340,No,66420
+2548,Emp_1548,IT,Male,Analyst,High School,25,62722,10289,No,73011
+2549,Emp_1549,Finance,,Engineer,Bachelors,48,49048,5597,No,54645
+2550,Emp_1550,IT,Male,Consultant,Masters,57,105205,20025,No,125230
+2551,Emp_1551,Finance,Male,Executive,High School,26,29777,12145,No,41922
+2552,Emp_1552,HR,Male,Analyst,PhD,54,74711,7902,Yes,82613
+2553,Emp_1553,Operations,Male,Engineer,Bachelors,55,56331,28029,Yes,84360
+2554,Emp_1554,IT,Female,Engineer,Bachelors,51,40968,13955,No,54923
+2555,Emp_1555,Sales,,Manager,PhD,29,73969,12694,No,86663
+2556,Emp_1556,Sales,Female,Manager,High School,47,31292,9830,No,41122
+2557,Emp_1557,Marketing,Female,Executive,Masters,58,60794,28930,No,89724
+2558,Emp_1558,Finance,Female,Manager,High School,55,99459,28752,No,128211
+2559,Emp_1559,IT,Female,Executive,PhD,28,70192,14834,No,85026
+2560,Emp_1560,Marketing,Female,Consultant,Bachelors,49,,15489,No,
+2561,Emp_1561,IT,Female,Executive,Masters,49,104193,20768,No,124961
+2562,Emp_1562,Finance,Female,Manager,Bachelors,35,89165,15364,No,104529
+2563,Emp_1563,Sales,Female,Consultant,PhD,59,87650,7160,Yes,94810
+2564,Emp_1564,HR,Male,Manager,High School,25,76516,18268,No,94784
+2565,Emp_1565,Sales,Female,Executive,Masters,39,119981,27262,No,147243
+2566,Emp_1566,Marketing,Male,Analyst,Bachelors,46,111110,29047,No,140157
+2567,Emp_1567,Operations,Male,Engineer,Bachelors,28,117885,25133,Yes,143018
+2568,Emp_1568,HR,Male,Manager,Bachelors,59,42257,19485,No,61742
+2569,Emp_1569,Marketing,Male,Executive,High School,49,103509,7922,Yes,111431
+2570,Emp_1570,Finance,Female,Consultant,Masters,26,111273,27870,No,139143
+2571,Emp_1571,HR,Male,Manager,High School,24,71672,29496,No,101168
+2572,Emp_1572,Marketing,Female,Manager,High School,52,83308,8804,No,92112
+2573,Emp_1573,Finance,Female,Engineer,High School,41,97583,26262,No,123845
+2574,Emp_1574,Sales,Male,Executive,PhD,40,42113,7368,Yes,49481
+2575,Emp_1575,Operations,Female,Analyst,PhD,32,20694,20157,Yes,40851
+2576,Emp_1576,Finance,Male,Consultant,PhD,24,35588,13093,No,48681
+2577,Emp_1577,IT,Male,Executive,Masters,44,81756,8932,Yes,90688
+2578,Emp_1578,Finance,Female,Consultant,High School,28,84085,16552,Yes,100637
+2579,Emp_1579,Finance,Female,Manager,High School,44,81142,10608,No,91750
+2580,Emp_1580,Operations,Male,Engineer,PhD,28,84373,28019,No,112392
+2581,Emp_1581,IT,Female,Engineer,High School,55,105603,17899,No,123502
+2582,Emp_1582,Marketing,Female,Analyst,High School,40,26704,27779,Yes,54483
+2583,Emp_1583,Marketing,Female,Engineer,Bachelors,30,60136,27485,No,87621
+2584,Emp_1584,Finance,Male,Manager,High School,39,87507,14292,No,101799
+2585,Emp_1585,IT,Male,Analyst,Bachelors,46,67361,14862,No,82223
+2586,Emp_1586,IT,Female,Executive,High School,35,78847,10531,Yes,89378
+2587,Emp_1587,Operations,Female,Engineer,Masters,46,31441,15412,No,46853
+2588,Emp_1588,Sales,Female,Analyst,PhD,40,117012,26354,No,143366
+2589,Emp_1589,Marketing,Female,Manager,Bachelors,36,34677,11344,,46021
+2590,Emp_1590,Operations,Female,Consultant,PhD,37,47818,29792,No,77610
+2591,Emp_1591,HR,Male,Consultant,Bachelors,48,21868,21759,Yes,43627
+2592,Emp_1592,Marketing,Female,Manager,Bachelors,31,103591,12887,Yes,116478
+2593,Emp_1593,Operations,Male,Manager,Bachelors,25,87264,22993,No,110257
+2594,Emp_1594,Marketing,Female,Consultant,Masters,40,93168,21158,No,114326
+2595,Emp_1595,Sales,Male,Analyst,High School,49,32043,24323,No,56366
+2596,Emp_1596,HR,Female,Consultant,Bachelors,42,91939,25446,No,117385
+2597,Emp_1597,Sales,Male,Manager,Masters,35,35732,22997,No,58729
+2598,Emp_1598,HR,Female,Engineer,Bachelors,54,75244,27962,No,103206
+2599,Emp_1599,Finance,Male,Executive,High School,31,38526,29235,Yes,67761
+2600,Emp_1600,Operations,Male,Engineer,Bachelors,40,29340,8679,No,38019
+2601,Emp_1601,HR,,Engineer,Masters,51,42394,12540,No,54934
+2602,Emp_1602,Sales,Male,Manager,High School,43,118557,14488,Yes,133045
+2603,Emp_1603,Marketing,Male,Consultant,Masters,24,24102,12074,No,36176
+2604,Emp_1604,HR,Male,Analyst,High School,58,39159,8996,No,48155
+2605,Emp_1605,Operations,Female,Engineer,High School,39,85092,26170,No,111262
+2606,Emp_1606,HR,Male,Consultant,PhD,32,26212,10695,No,36907
+2607,Emp_1607,IT,Female,Analyst,PhD,23,117360,28382,No,145742
+2608,Emp_1608,Marketing,Female,Engineer,PhD,33,57405,19235,Yes,76640
+2609,Emp_1609,Operations,Female,Analyst,High School,27,97061,7366,No,104427
+2610,Emp_1610,Operations,Female,Consultant,Bachelors,50,114296,19164,No,133460
+2611,Emp_1611,Finance,Female,Executive,Masters,51,75186,11764,No,86950
+2612,Emp_1612,,Male,Consultant,Masters,23,64239,20527,Yes,84766
+2613,Emp_1613,Finance,Male,Manager,Masters,30,112993,21292,No,134285
+2614,Emp_1614,Operations,Male,Analyst,PhD,23,30532,6614,No,37146
+2615,Emp_1615,Marketing,Female,Executive,High School,50,99054,25939,No,124993
+2616,Emp_1616,HR,Male,Analyst,PhD,54,92012,19396,No,111408
+2617,Emp_1617,HR,Male,Analyst,Bachelors,31,105279,23800,No,129079
+2618,Emp_1618,Marketing,Male,Engineer,High School,55,86540,28672,No,115212
+2619,Emp_1619,Operations,Male,Manager,Masters,29,23271,28246,No,51517
+2620,Emp_1620,HR,Male,Analyst,PhD,58,65482,25037,No,90519
+2621,Emp_1621,HR,Female,Consultant,PhD,54,20209,28023,No,48232
+2622,Emp_1622,HR,Male,Consultant,Bachelors,27,110999,21880,No,132879
+2623,Emp_1623,Sales,Female,Engineer,Bachelors,40,25539,21888,No,47427
+2624,Emp_1624,Sales,Female,Manager,PhD,53,39977,29083,No,69060
+2625,Emp_1625,IT,Female,Manager,Bachelors,48,94142,10733,No,104875
+2626,Emp_1626,Finance,Female,Consultant,Masters,22,119588,29439,Yes,149027
+2627,Emp_1627,Marketing,Female,Executive,Bachelors,54,88684,8216,No,96900
+2628,Emp_1628,Marketing,Male,Engineer,Bachelors,53,119072,27072,No,146144
+2629,Emp_1629,Marketing,Male,Engineer,PhD,26,25607,9364,No,34971
+2630,Emp_1630,IT,Male,Consultant,PhD,38,105122,17269,No,122391
+2631,Emp_1631,Sales,Female,Consultant,High School,29,114786,27426,No,142212
+2632,Emp_1632,Operations,Male,Executive,High School,55,71939,22861,No,94800
+2633,Emp_1633,Operations,Male,Executive,PhD,30,38594,18829,No,57423
+2634,Emp_1634,IT,Female,Manager,Bachelors,44,78382,9960,No,88342
+2635,Emp_1635,Operations,Female,Engineer,Bachelors,56,27399,23781,No,51180
+2636,Emp_1636,Marketing,Female,Engineer,High School,28,45117,13301,No,58418
+2637,Emp_1637,Finance,Female,Consultant,High School,36,118662,13841,Yes,132503
+2638,Emp_1638,HR,Male,Manager,High School,41,53617,27578,No,81195
+2639,Emp_1639,Sales,Female,Engineer,Masters,46,27498,28954,No,56452
+2640,Emp_1640,Sales,Female,Manager,Masters,24,70624,12730,No,83354
+2641,Emp_1641,IT,Male,Manager,High School,45,29628,22883,No,52511
+2642,Emp_1642,Sales,Male,Consultant,Bachelors,55,20329,28619,No,48948
+2643,Emp_1643,Marketing,Female,Manager,High School,43,58619,21979,No,80598
+2644,Emp_1644,Operations,Male,Executive,Masters,32,27032,5978,Yes,33010
+2645,Emp_1645,Marketing,Female,Executive,Bachelors,29,68094,5730,No,73824
+2646,Emp_1646,IT,Female,Analyst,Masters,56,58034,5056,No,63090
+2647,Emp_1647,Marketing,Male,Consultant,Bachelors,59,106158,7243,No,113401
+2648,Emp_1648,Operations,Male,Analyst,Masters,29,75264,27263,No,102527
+2649,Emp_1649,Finance,Female,Executive,Bachelors,58,114120,6701,No,120821
+2650,Emp_1650,IT,Female,Analyst,Bachelors,48,67850,28613,No,96463
+2651,Emp_1651,Finance,Female,Consultant,Bachelors,49,24722,22670,No,47392
+2652,Emp_1652,HR,Male,Consultant,Bachelors,55,37772,13303,Yes,51075
+2653,Emp_1653,Finance,Female,Manager,PhD,53,106105,20100,No,126205
+2654,Emp_1654,HR,Female,Engineer,Masters,36,61679,17998,No,79677
+2655,Emp_1655,HR,Female,Manager,Masters,38,88771,14393,Yes,103164
+2656,Emp_1656,Finance,Female,Consultant,PhD,54,24576,5947,Yes,30523
+2657,Emp_1657,IT,Female,Executive,Bachelors,37,,25505,No,
+2658,Emp_1658,Operations,Male,Executive,Bachelors,50,119404,11553,No,130957
+2659,Emp_1659,Marketing,Female,Manager,Masters,30,61632,5757,No,67389
+2660,Emp_1660,Marketing,Female,Consultant,PhD,54,61476,19866,No,81342
+2661,Emp_1661,Operations,Female,Executive,Bachelors,50,50285,16580,No,66865
+2662,Emp_1662,HR,Female,Consultant,Bachelors,34,44154,10651,No,54805
+2663,Emp_1663,HR,Male,Executive,Bachelors,42,40054,12273,Yes,52327
+2664,Emp_1664,IT,Male,Consultant,High School,42,37165,15033,Yes,52198
+2665,Emp_1665,Sales,Male,Analyst,PhD,26,34439,8535,No,42974
+2666,Emp_1666,Finance,Female,Consultant,Bachelors,31,-30000,23677,No,-6323
+2667,Emp_1667,HR,Female,Consultant,High School,27,108051,22488,No,130539
+2668,Emp_1668,Marketing,Male,Manager,PhD,34,46962,13853,No,60815
+2669,Emp_1669,IT,Male,Analyst,Bachelors,22,73934,5908,Yes,79842
+2670,Emp_1670,Finance,Male,Engineer,Masters,41,57763,27923,No,85686
+2671,Emp_1671,IT,Female,Manager,High School,29,84094,9617,No,93711
+2672,Emp_1672,Finance,Female,Engineer,High School,31,39464,15048,Yes,54512
+2673,Emp_1673,Finance,Male,Executive,Bachelors,30,62036,28453,No,90489
+2674,Emp_1674,Operations,Male,Engineer,Bachelors,24,115949,7311,No,123260
+2675,Emp_1675,HR,Male,Consultant,High School,32,53270,21020,No,74290
+2676,Emp_1676,IT,Female,Engineer,Masters,33,62299,22173,No,84472
+2677,Emp_1677,IT,Female,Manager,Masters,31,105805,18585,Yes,124390
+2678,Emp_1678,Operations,Female,Manager,PhD,46,51541,19017,No,70558
+2679,Emp_1679,Marketing,Male,Engineer,Bachelors,46,93545,21555,No,115100
+2680,Emp_1680,Marketing,Male,Manager,Masters,32,102543,17552,No,120095
+2681,Emp_1681,HR,Female,Manager,PhD,57,111998,29373,No,141371
+2682,Emp_1682,HR,Male,Engineer,Masters,47,97078,18337,Yes,115415
+2683,Emp_1683,Sales,Female,Analyst,Bachelors,35,102970,6885,,109855
+2684,Emp_1684,Operations,Male,Analyst,PhD,22,49765,6049,No,55814
+2685,Emp_1685,Marketing,Male,Executive,PhD,25,43769,25513,No,69282
+2686,Emp_1686,Finance,Male,Manager,PhD,51,108001,15503,,123504
+2687,Emp_1687,IT,Male,Engineer,Masters,33,107404,6161,No,113565
+2688,Emp_1688,HR,Female,Manager,Bachelors,56,40156,5815,No,45971
+2689,Emp_1689,IT,Male,Consultant,PhD,34,105836,8766,No,114602
+2690,Emp_1690,IT,Female,Manager,High School,52,70481,26045,No,96526
+2691,Emp_1691,Sales,Female,Manager,Bachelors,59,33435,8239,No,41674
+2692,Emp_1692,Marketing,Female,Analyst,High School,44,89650,18942,No,108592
+2693,Emp_1693,HR,Male,Engineer,High School,25,66336,13272,No,79608
+2694,Emp_1694,IT,Female,Manager,PhD,37,56135,24188,No,80323
+2695,Emp_1695,HR,Female,Analyst,PhD,28,93631,29415,No,123046
+2696,Emp_1696,Finance,Female,Executive,Masters,43,57909,5869,No,63778
+2697,Emp_1697,Sales,Male,Analyst,Masters,50,89487,10526,No,100013
+2698,Emp_1698,Finance,Male,Analyst,Masters,32,41468,12741,No,54209
+2699,Emp_1699,HR,Female,Analyst,Bachelors,54,112609,9694,Yes,122303
+2700,Emp_1700,HR,Male,Manager,Masters,50,67655,6934,Yes,74589
+2701,Emp_1701,Marketing,Female,Manager,High School,33,54341,26556,No,80897
+2702,Emp_1702,IT,Female,Executive,Masters,28,84182,22087,No,106269
+2703,Emp_1703,IT,Male,Consultant,PhD,47,71786,21318,Yes,93104
+2704,Emp_1704,Finance,Female,Consultant,Masters,30,88304,23907,No,112211
+2705,Emp_1705,Sales,Male,Consultant,Bachelors,55,66514,24023,No,90537
+2706,Emp_1706,Operations,Male,Executive,Bachelors,34,53979,11159,No,65138
+2707,Emp_1707,IT,Female,Consultant,High School,57,110887,20719,No,131606
+2708,Emp_1708,Marketing,Male,Consultant,Bachelors,46,100981,25293,No,126274
+2709,Emp_1709,Finance,Male,Analyst,Masters,45,75107,17993,No,93100
+2710,Emp_1710,Finance,Female,Manager,PhD,38,21160,18813,No,39973
+2711,Emp_1711,Operations,Female,Manager,Bachelors,23,107897,6164,No,114061
+2712,Emp_1712,Marketing,Male,Analyst,High School,34,92577,5619,Yes,98196
+2713,Emp_1713,Sales,Male,Analyst,Masters,52,104303,12982,No,117285
+2714,Emp_1714,Marketing,Female,Analyst,High School,50,30846,8066,Yes,38912
+2715,Emp_1715,Sales,Male,Manager,Bachelors,49,39924,26256,No,66180
+2716,Emp_1716,Marketing,Male,Consultant,Bachelors,48,33882,13638,Yes,47520
+2717,Emp_1717,Marketing,Male,Analyst,High School,36,100274,7337,No,107611
+2718,Emp_1718,HR,,Executive,Masters,52,106555,29784,No,136339
+2719,Emp_1719,Finance,Male,Analyst,Bachelors,36,21095,10594,Yes,31689
+2720,Emp_1720,Marketing,Male,Engineer,PhD,54,60983,7460,No,68443
+2721,Emp_1721,Operations,Male,Analyst,Bachelors,41,34123,11820,Yes,45943
+2722,Emp_1722,Marketing,Female,Manager,Masters,33,113668,26930,No,140598
+2723,Emp_1723,IT,Female,Analyst,Bachelors,58,86615,8442,No,95057
+2724,Emp_1724,Finance,Female,Engineer,High School,30,115193,21191,No,136384
+2725,Emp_1725,IT,Female,Executive,Bachelors,44,65278,24095,No,89373
+2726,Emp_1726,Finance,Female,Consultant,Bachelors,29,117911,21326,No,139237
+2727,Emp_1727,IT,Male,Analyst,Masters,53,110290,15529,No,125819
+2728,Emp_1728,Marketing,Male,Engineer,High School,35,71999,22675,No,94674
+2729,Emp_1729,Marketing,Male,Engineer,Masters,48,51153,15390,No,66543
+2730,Emp_1730,HR,Male,Executive,Bachelors,46,38344,19030,No,57374
+2731,Emp_1731,Operations,Female,Manager,PhD,34,119777,10374,No,130151
+2732,Emp_1732,IT,Male,Analyst,Bachelors,42,57656,18142,No,75798
+2733,Emp_1733,Sales,Male,Engineer,Masters,52,90515,24039,Yes,114554
+2734,Emp_1734,HR,Female,Executive,PhD,58,21212,17204,No,38416
+2735,Emp_1735,IT,Male,Consultant,Masters,26,29001,27897,No,56898
+2736,Emp_1736,IT,Male,Engineer,Masters,34,98784,12394,No,111178
+2737,Emp_1737,HR,Female,Executive,High School,49,118723,22088,Yes,140811
+2738,Emp_1738,Marketing,Male,Manager,PhD,46,101144,5825,No,106969
+2739,Emp_1739,IT,Male,Manager,Bachelors,56,56427,14196,Yes,70623
+2740,Emp_1740,Marketing,Male,Engineer,Masters,28,51368,16652,No,68020
+2741,Emp_1741,HR,Male,Engineer,Bachelors,59,90819,21760,No,112579
+2742,Emp_1742,Marketing,Male,Analyst,High School,53,81160,5972,No,87132
+2743,Emp_1743,Finance,Female,Executive,High School,24,45854,25597,No,71451
+2744,Emp_1744,Sales,Female,Engineer,PhD,58,30715,16268,No,46983
+2745,Emp_1745,IT,Female,Analyst,High School,43,101701,5443,No,107144
+2746,Emp_1746,Operations,Female,Analyst,High School,29,78784,28903,No,107687
+2747,Emp_1747,Sales,Female,Engineer,Bachelors,38,119644,5754,No,125398
+2748,Emp_1748,Marketing,Female,Manager,High School,48,46797,21023,No,67820
+2749,Emp_1749,IT,Male,Executive,High School,54,67573,26119,No,93692
+2750,Emp_1750,Marketing,Female,Executive,Masters,38,96120,15363,No,111483
+2751,Emp_1751,Finance,Female,Manager,High School,33,34780,15897,No,50677
+2752,Emp_1752,HR,Male,Engineer,Masters,48,57905,10396,Yes,68301
+2753,Emp_1753,IT,Male,Executive,High School,29,0,8465,No,8465
+2754,Emp_1754,Finance,Female,Engineer,High School,44,53359,7711,No,61070
+2755,Emp_1755,Finance,Male,Engineer,PhD,50,86062,23791,No,109853
+2756,Emp_1756,IT,Female,Analyst,PhD,41,93391,26972,Yes,120363
+2757,Emp_1757,Marketing,Male,Manager,Masters,37,63463,27488,No,90951
+2758,Emp_1758,Operations,Female,Engineer,High School,38,119596,10747,No,130343
+2759,Emp_1759,Finance,Male,Consultant,Bachelors,37,115018,23107,No,138125
+2760,Emp_1760,Sales,Male,Manager,PhD,40,36571,28608,No,65179
+2761,Emp_1761,Finance,Female,Executive,Bachelors,29,117276,6919,No,124195
+2762,Emp_1762,Operations,Female,Analyst,PhD,59,39142,22302,No,61444
+2763,Emp_1763,Marketing,malee,Executive,PhD,59,45104,18473,Yes,63577
+2764,Emp_1764,Marketing,Female,Executive,High School,50,28625,25599,No,54224
+2765,Emp_1765,Sales,Female,Manager,PhD,57,59199,21965,Yes,81164
+2766,Emp_1766,Finance,Male,Executive,Bachelors,47,35926,19235,No,55161
+2767,Emp_1767,Marketing,Female,Engineer,PhD,52,51218,20710,Yes,71928
+2768,Emp_1768,Operations,Female,Executive,Masters,33,64472,19434,No,83906
+2769,Emp_1769,IT,Male,Analyst,High School,38,111916,18478,Yes,130394
+2770,Emp_1770,HR,Male,Analyst,High School,36,40566,8881,No,49447
+2771,Emp_1771,HR,Female,Consultant,Masters,30,76125,25293,Yes,101418
+2772,Emp_1772,HR,Male,Analyst,Masters,33,53205,6999,No,60204
+2773,Emp_1773,Finance,Male,Executive,Masters,53,49717,19849,No,69566
+2774,Emp_1774,Sales,Female,Analyst,PhD,46,69984,15903,Yes,85887
+2775,Emp_1775,Marketing,Male,Manager,High School,39,45135,21784,No,66919
+2776,Emp_1776,IT,Male,Analyst,Masters,36,48164,19700,No,67864
+2777,Emp_1777,Operations,Female,Engineer,PhD,53,94489,25032,Yes,119521
+2778,Emp_1778,IT,Female,Manager,Masters,27,58562,10445,Yes,69007
+2779,Emp_1779,Operations,Male,Consultant,Bachelors,56,89110,7628,No,96738
+2780,Emp_1780,Finance,Male,Engineer,Bachelors,55,40169,23040,Yes,63209
+2781,Emp_1781,HR,Female,Executive,High School,59,79858,22004,Yes,101862
+2782,Emp_1782,Finance,Male,Executive,PhD,26,41604,5246,No,46850
+2783,Emp_1783,Sales,Male,Executive,Bachelors,39,109670,10212,No,119882
+2784,Emp_1784,Sales,Male,Engineer,Bachelors,37,108738,8339,No,117077
+2785,Emp_1785,Operations,Female,Engineer,PhD,29,20684,28142,Yes,48826
+2786,Emp_1786,Marketing,Male,Engineer,Masters,46,28007,28470,No,56477
+2787,Emp_1787,Marketing,Male,Manager,PhD,53,,24394,No,
+2788,Emp_1788,Operations,Female,Manager,Masters,47,69582,26103,No,95685
+2789,Emp_1789,Sales,Male,Executive,Bachelors,43,94791,7368,Yes,102159
+2790,Emp_1790,Sales,Male,Analyst,Bachelors,52,117798,17186,No,134984
+2791,Emp_1791,Sales,Female,Executive,Bachelors,31,103629,6839,No,110468
+2792,Emp_1792,Finance,Female,Consultant,High School,33,25782,24287,No,50069
+2793,Emp_1793,Sales,Female,Manager,High School,49,86770,11205,No,97975
+2794,Emp_1794,IT,Female,Engineer,High School,27,77645,9395,No,87040
+2795,Emp_1795,HR,Male,Manager,PhD,41,119724,20290,Yes,140014
+2796,Emp_1796,Sales,Male,Engineer,Bachelors,26,51996,27151,No,79147
+2797,Emp_1797,Operations,Female,Consultant,Bachelors,44,49204,8691,No,57895
+2798,Emp_1798,HR,Female,Consultant,PhD,30,37152,12470,No,49622
+2799,Emp_1799,Finance,Male,Manager,High School,50,75186,8841,No,84027
+2800,Emp_1800,Operations,Female,Engineer,PhD,37,110555,9348,Yes,119903
+2801,Emp_1801,HR,Male,Consultant,High School,43,105024,28005,No,133029
+2802,Emp_1802,Operations,Female,Executive,Bachelors,29,39689,22776,No,62465
+2803,Emp_1803,Finance,Male,Executive,Masters,41,70690,11060,No,81750
+2804,Emp_1804,IT,Female,Engineer,High School,35,114042,25639,No,139681
+2805,Emp_1805,Finance,Female,Manager,Bachelors,58,103251,20525,No,123776
+2806,Emp_1806,Finance,Male,Consultant,Bachelors,55,77320,9300,Yes,86620
+2807,Emp_1807,Operations,Female,Manager,Masters,32,84226,8338,,92564
+2808,Emp_1808,Marketing,Male,Executive,Bachelors,54,76091,10487,No,86578
+2809,Emp_1809,Sales,Male,Consultant,Bachelors,52,99301,8514,,107815
+2810,Emp_1810,Sales,Male,Manager,High School,55,41942,22143,Yes,64085
+2811,Emp_1811,IT,Male,Analyst,High School,28,58712,16280,No,74992
+2812,Emp_1812,IT,Male,Engineer,Masters,44,85277,15307,No,100584
+2813,Emp_1813,Sales,Female,Engineer,Masters,28,69632,14915,Yes,84547
+2814,Emp_1814,Marketing,Female,Analyst,Bachelors,46,58031,16158,No,74189
+2815,Emp_1815,Sales,Male,Executive,High School,24,40478,13621,No,54099
+2816,Emp_1816,Marketing,,Consultant,Masters,59,42551,15547,No,58098
+2817,Emp_1817,IT,Male,Engineer,Masters,41,68068,28177,No,96245
+2818,Emp_1818,HR,Female,Analyst,PhD,55,113608,18485,No,132093
+2819,Emp_1819,Operations,Female,Analyst,Masters,51,55561,7459,No,63020
+2820,Emp_1820,IT,Female,Executive,Bachelors,38,22892,10273,No,33165
+2821,Emp_1821,IT,Female,Executive,High School,31,119502,23102,No,142604
+2822,Emp_1822,Finance,Male,Manager,Masters,56,44395,14457,Yes,58852
+2823,Emp_1823,Finance,Male,Engineer,PhD,41,38756,10423,No,49179
+2824,Emp_1824,Finance,Female,Manager,High School,39,107710,22692,No,130402
+2825,Emp_1825,Operations,Female,Analyst,Masters,48,54651,22434,No,77085
+2826,Emp_1826,Finance,Male,Consultant,PhD,57,86333,10479,Yes,96812
+2827,Emp_1827,,Female,Consultant,Masters,44,93745,20419,Yes,114164
+2828,Emp_1828,Sales,Male,Executive,High School,53,69306,7249,No,76555
+2829,Emp_1829,HR,Male,Consultant,High School,31,,7809,No,
+2830,Emp_1830,IT,Male,Consultant,High School,32,48024,7921,No,55945
+2831,Emp_1831,Marketing,Female,Consultant,Bachelors,59,114950,9676,No,124626
+2832,Emp_1832,HR,Male,Analyst,Masters,27,60818,25425,No,86243
+2833,Emp_1833,Marketing,Female,Consultant,Bachelors,55,25947,7417,No,33364
+2834,Emp_1834,Marketing,Male,Consultant,High School,57,95153,21916,Yes,117069
+2835,Emp_1835,IT,Female,Consultant,PhD,58,,18463,No,
+2836,Emp_1836,Sales,Female,Manager,Masters,38,114238,13167,No,127405
+2837,Emp_1837,Finance,Female,Analyst,Bachelors,33,87428,6469,No,93897
+2838,Emp_1838,Operations,Male,Executive,Masters,42,49754,12292,No,62046
+2839,Emp_1839,Sales,Male,Manager,PhD,40,83355,28526,No,111881
+2840,Emp_1840,Operations,Female,Engineer,Bachelors,24,78241,27384,No,105625
+2841,Emp_1841,IT,Female,Analyst,High School,39,88960,28465,No,117425
+2842,Emp_1842,IT,Female,Analyst,Bachelors,40,33418,26033,No,59451
+2843,Emp_1843,IT,Male,Engineer,Masters,27,115422,11931,No,127353
+2844,Emp_1844,HR,Male,Engineer,Masters,37,108593,24808,Yes,133401
+2845,Emp_1845,Operations,Male,Engineer,Masters,29,75184,6091,Yes,81275
+2846,Emp_1846,Sales,Male,Executive,Masters,39,24833,21363,No,46196
+2847,Emp_1847,Sales,Female,Consultant,High School,33,95430,29233,Yes,124663
+2848,Emp_1848,Marketing,Female,Analyst,Bachelors,31,61833,26038,Yes,87871
+2849,Emp_1849,Marketing,Male,Consultant,High School,28,20565,5260,No,25825
+2850,Emp_1850,Marketing,Male,Consultant,High School,22,60180,15456,No,75636
+2851,Emp_1851,IT,Female,Engineer,High School,57,38402,27320,No,65722
+2852,Emp_1852,Sales,Male,Executive,Masters,42,62845,18435,No,81280
+2853,Emp_1853,Operations,Male,Manager,Masters,58,95851,14377,No,110228
+2854,Emp_1854,IT,Male,Executive,Masters,45,32834,20813,Yes,53647
+2855,Emp_1855,HR,Male,Consultant,Bachelors,46,87850,25754,No,113604
+2856,Emp_1856,Marketing,Male,Executive,PhD,28,57180,9301,No,66481
+2857,Emp_1857,IT,Male,Engineer,Masters,38,23883,12207,No,36090
+2858,Emp_1858,IT,Female,Manager,Bachelors,50,,27203,No,
+2859,Emp_1859,HR,Male,Engineer,Masters,51,31695,21476,No,53171
+2860,Emp_1860,Finance,Male,Manager,Masters,28,43123,26545,No,69668
+2861,Emp_1861,Sales,Female,Consultant,High School,54,78481,29016,Yes,107497
+2862,Emp_1862,Operations,Female,Manager,High School,28,93438,27592,No,121030
+2863,Emp_1863,Finance,Female,Manager,High School,45,37573,13556,No,51129
+2864,Emp_1864,Marketing,Male,Manager,Bachelors,32,114910,26300,No,141210
+2865,Emp_1865,IT,Female,Executive,PhD,30,76494,18795,No,95289
+2866,Emp_1866,HR,Male,Executive,PhD,33,32288,25102,Yes,57390
+2867,Emp_1867,HR,Male,Consultant,Bachelors,56,66978,11125,No,78103
+2868,Emp_1868,Sales,Male,Manager,Masters,25,92420,6924,No,99344
+2869,Emp_1869,Finance,Female,Analyst,Bachelors,57,96095,24479,No,120574
+2870,Emp_1870,Sales,Female,Consultant,Masters,49,74672,11683,Yes,86355
+2871,Emp_1871,IT,Female,Manager,Bachelors,34,81821,26565,No,108386
+2872,Emp_1872,Sales,Female,Manager,Bachelors,44,103661,23922,No,127583
+2873,Emp_1873,Operations,Female,Executive,Bachelors,40,89224,23660,No,112884
+2874,Emp_1874,HR,Male,Consultant,PhD,58,109405,18331,No,127736
+2875,Emp_1875,HR,Male,Manager,High School,45,74796,29578,No,104374
+2876,Emp_1876,Marketing,Male,Manager,Bachelors,37,64706,14945,No,79651
+2877,Emp_1877,Marketing,Male,Consultant,PhD,54,24023,22294,No,46317
+2878,Emp_1878,IT,Female,Analyst,High School,33,102636,5306,No,107942
+2879,Emp_1879,Operations,Female,Consultant,High School,55,56735,27959,No,84694
+2880,Emp_1880,Finance,Male,Consultant,Bachelors,28,92959,9231,No,102190
+2881,Emp_1881,Sales,Female,Analyst,Masters,32,59218,11028,No,70246
+2882,Emp_1882,IT,Female,Consultant,Masters,52,32213,17207,No,49420
+2883,Emp_1883,Marketing,Male,Manager,Masters,50,118694,11658,No,130352
+2884,Emp_1884,Sales,Male,Consultant,Bachelors,34,48460,11336,No,59796
+2885,Emp_1885,Marketing,Female,Analyst,Masters,52,84680,18896,No,103576
+2886,Emp_1886,Sales,Female,Engineer,PhD,23,51017,14630,No,65647
+2887,Emp_1887,Finance,Male,Consultant,PhD,36,118536,22256,Yes,140792
+2888,Emp_1888,IT,Male,Executive,PhD,32,112038,6141,Yes,118179
+2889,Emp_1889,Sales,Male,Manager,PhD,55,50990,22049,No,73039
+2890,Emp_1890,Operations,Female,Manager,High School,25,39515,13400,Yes,52915
+2891,Emp_1891,HR,Male,Executive,PhD,32,49991,5951,No,55942
+2892,Emp_1892,Operations,,Executive,Masters,50,27634,14249,Yes,41883
+2893,Emp_1893,Operations,,Consultant,Bachelors,23,97034,17936,Yes,114970
+2894,Emp_1894,HR,Female,Executive,Masters,37,96452,19455,Yes,115907
+2895,Emp_1895,Operations,Female,Engineer,PhD,34,49377,9722,No,59099
+2896,Emp_1896,Sales,Female,Analyst,High School,58,53001,17812,No,70813
+2897,Emp_1897,Sales,Female,Executive,PhD,38,21391,9008,Yes,30399
+2898,Emp_1898,Sales,Male,Executive,Bachelors,42,85206,15060,No,100266
+2899,Emp_1899,HR,Male,Engineer,Masters,40,62215,18056,No,80271
+2900,Emp_1900,Operations,Female,Manager,Bachelors,28,99720,11655,No,111375
+2901,Emp_1901,HR,Female,Manager,Bachelors,59,47114,27574,No,74688
+2902,Emp_1902,Sales,Female,Consultant,Bachelors,29,31882,22155,Yes,54037
+2903,Emp_1903,Operations,,Engineer,Masters,34,37273,18027,No,55300
+2904,Emp_1904,Operations,Female,Analyst,PhD,58,65647,9030,Yes,74677
+2905,Emp_1905,Marketing,Male,Analyst,Bachelors,23,102665,29243,No,131908
+2906,Emp_1906,Marketing,Male,Engineer,Masters,32,84892,5521,Yes,90413
+2907,Emp_1907,Finance,Male,Analyst,High School,45,62679,24739,No,87418
+2908,Emp_1908,IT,Male,Manager,Masters,27,20427,6400,No,26827
+2909,Emp_1909,Marketing,Female,Analyst,High School,47,116952,16930,Yes,133882
+2910,Emp_1910,HR,Male,Analyst,Masters,28,86267,8723,No,94990
+2911,Emp_1911,Marketing,Female,Engineer,PhD,40,20799,11579,No,32378
+2912,Emp_1912,Finance,Female,Engineer,Bachelors,27,75659,24631,No,100290
+2913,Emp_1913,,Female,Analyst,PhD,50,114409,23242,No,137651
+2914,Emp_1914,Finance,Male,Executive,Masters,23,27025,9781,Yes,36806
+2915,Emp_1915,Operations,Female,Engineer,Bachelors,40,34481,25448,No,59929
+2916,Emp_1916,Operations,Male,Consultant,High School,25,45411,17873,No,63284
+2917,Emp_1917,IT,Male,Consultant,Masters,27,116894,23782,No,140676
+2918,Emp_1918,Marketing,Female,Manager,Bachelors,58,34961,21526,No,56487
+2919,Emp_1919,HR,Female,Analyst,High School,49,41767,26446,No,68213
+2920,Emp_1920,HR,Female,Executive,High School,51,71690,16043,No,87733
+2921,Emp_1921,Sales,Male,Manager,PhD,28,72870,24853,No,97723
+2922,Emp_1922,Operations,Female,Analyst,Masters,30,56135,21375,No,77510
+2923,Emp_1923,HR,Male,Engineer,High School,46,84514,25079,No,109593
+2924,Emp_1924,IT,Female,Consultant,Bachelors,54,106928,22101,No,129029
+2925,Emp_1925,Operations,Female,Executive,High School,22,98798,5642,Yes,104440
+2926,Emp_1926,,Male,Consultant,High School,27,90765,23932,No,114697
+2927,Emp_1927,HR,Male,Engineer,PhD,39,43772,16885,Yes,60657
+2928,Emp_1928,HR,Male,Analyst,PhD,31,38799,29945,No,68744
+2929,Emp_1929,Sales,Male,Engineer,Bachelors,49,43555,25034,No,68589
+2930,Emp_1930,HR,Male,Engineer,PhD,32,,12549,No,
+2931,Emp_1931,Operations,Male,Consultant,High School,54,39333,18397,No,57730
+2932,Emp_1932,Operations,Female,Executive,High School,22,24261,20074,No,44335
+2933,Emp_1933,Operations,Female,Engineer,PhD,34,89002,18771,No,107773
+2934,Emp_1934,Sales,Male,Consultant,High School,58,66553,5949,No,72502
+2935,Emp_1935,Sales,Female,Executive,High School,41,23088,26828,No,49916
+2936,Emp_1936,HR,Male,Analyst,Bachelors,22,65783,21905,No,87688
+2937,Emp_1937,Finance,Female,Analyst,PhD,24,21115,28016,No,49131
+2938,Emp_1938,Finance,Female,Manager,High School,39,90114,27432,No,117546
+2939,Emp_1939,Sales,Male,Consultant,PhD,35,88126,19732,Yes,107858
+2940,Emp_1940,HR,Male,Executive,Bachelors,52,92908,21738,No,114646
+2941,Emp_1941,Finance,Male,Engineer,PhD,48,89109,22866,Yes,111975
+2942,Emp_1942,HR,Female,Analyst,High School,38,22978,14839,No,37817
+2943,Emp_1943,HR,Male,Executive,PhD,50,29422,17823,No,47245
+2944,Emp_1944,HR,Female,Consultant,High School,57,63626,28378,No,92004
+2945,Emp_1945,Marketing,Male,Manager,High School,58,109233,23599,No,132832
+2946,Emp_1946,Operations,Female,Analyst,High School,47,76174,26100,No,102274
+2947,Emp_1947,HR,Female,Executive,Bachelors,38,116356,27205,No,143561
+2948,Emp_1948,Marketing,Male,Executive,PhD,43,,23921,No,
+2949,Emp_1949,Sales,Female,Executive,Bachelors,46,90461,19690,No,110151
+2950,Emp_1950,Finance,Female,Consultant,PhD,23,77199,11339,No,88538
+2951,Emp_1951,Operations,Male,Consultant,Bachelors,43,49430,15956,Yes,65386
+2952,Emp_1952,Finance,Female,Consultant,Masters,26,48834,26303,No,75137
+2953,Emp_1953,Operations,Male,Engineer,High School,25,44435,28459,No,72894
+2954,Emp_1954,Finance,Male,Executive,High School,57,107212,8765,Yes,115977
+2955,Emp_1955,Operations,Male,Analyst,Bachelors,27,75797,28466,No,104263
+2956,Emp_1956,Finance,Male,Consultant,Masters,42,63554,7827,No,71381
+2957,Emp_1957,Finance,Female,Consultant,High School,34,74555,7058,Yes,81613
+2958,Emp_1958,Finance,Female,Executive,PhD,58,105350,29133,Yes,134483
+2959,Emp_1959,,Female,Consultant,Bachelors,46,34716,16519,No,51235
+2960,Emp_1960,hr,Male,Engineer,High School,47,80261,5730,No,85991
+2961,Emp_1961,HR,Female,Engineer,High School,41,47528,6832,No,54360
+2962,Emp_1962,IT,Female,Consultant,Bachelors,54,21995,13600,Yes,35595
+2963,Emp_1963,Marketing,Male,Executive,Bachelors,35,42414,27889,Yes,70303
+2964,Emp_1964,IT,Male,Executive,PhD,57,33844,20618,No,54462
+2965,Emp_1965,IT,Female,Executive,PhD,38,56659,12170,No,68829
+2966,Emp_1966,Operations,Male,Manager,High School,42,35522,9179,No,44701
+2967,Emp_1967,HR,Male,Consultant,High School,37,94034,11299,No,105333
+2968,Emp_1968,Operations,Male,Executive,Bachelors,37,62322,12830,Yes,75152
+2969,Emp_1969,HR,Male,Engineer,High School,41,87638,16439,No,104077
+2970,Emp_1970,HR,Female,Analyst,High School,50,28524,9802,No,38326
+2971,Emp_1971,Finance,Male,Analyst,Bachelors,49,50846,27441,No,78287
+2972,Emp_1972,Sales,Male,Executive,High School,29,93643,11615,No,105258
+2973,Emp_1973,Finance,Male,Analyst,High School,45,80096,11762,,91858
+2974,Emp_1974,Sales,Male,Analyst,Masters,24,103804,10543,Yes,114347
+2975,Emp_1975,Operations,Male,Manager,PhD,46,67703,29709,No,97412
+2976,Emp_1976,Sales,Male,Engineer,Bachelors,40,44399,9883,No,54282
+2977,Emp_1977,Operations,Male,Engineer,Masters,54,95160,28434,No,123594
+2978,Emp_1978,IT,Male,Manager,PhD,23,112662,26343,No,139005
+2979,Emp_1979,IT,Female,Manager,PhD,36,108667,20739,No,129406
+2980,Emp_1980,Sales,Male,Analyst,PhD,43,68591,5666,No,74257
+2981,Emp_1981,Sales,Female,Consultant,Masters,31,40714,5276,Yes,45990
+2982,Emp_1982,Operations,Male,Analyst,Masters,39,,19063,No,
+2983,Emp_1983,Finance,Male,Manager,PhD,43,104106,5881,No,109987
+2984,Emp_1984,Operations,Male,Engineer,High School,48,98018,7060,No,105078
+2985,Emp_1985,Finance,femal,Analyst,High School,34,119854,19677,No,139531
+2986,Emp_1986,IT,Female,Consultant,Masters,54,79136,23466,Yes,102602
+2987,Emp_1987,HR,,Analyst,Masters,26,53414,11702,No,65116
+2988,Emp_1988,Sales,Male,Executive,Masters,47,106576,14429,No,121005
+2989,Emp_1989,Finance,Female,Analyst,PhD,34,98943,20853,No,119796
+2990,Emp_1990,Operations,Female,Manager,High School,48,65468,5158,No,70626
+2991,Emp_1991,IT,Male,Engineer,Masters,35,118841,20996,No,139837
+2992,Emp_1992,Finance,Female,Engineer,Masters,45,99702,10229,No,109931
+2993,Emp_1993,Operations,Female,Manager,Bachelors,24,92108,12956,No,105064
+2994,Emp_1994,Sales,Female,Executive,PhD,51,118538,28898,No,147436
+2995,Emp_1995,Sales,Male,Manager,Bachelors,56,112508,29187,No,141695
+2996,Emp_1996,Marketing,Male,Analyst,High School,35,66835,17566,No,84401
+2997,Emp_1997,HR,Male,Manager,Bachelors,33,83333,7526,No,90859
+2998,Emp_1998,Marketing,Female,Manager,Bachelors,49,62464,29686,No,92150
+2999,Emp_1999,IT,Male,Executive,Bachelors,50,42923,12803,No,55726
+3000,Emp_2000,Finance,Female,Analyst,PhD,38,81855,11574,Yes,93429
